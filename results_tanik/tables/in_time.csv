@@ -1,0 +1,25 @@
+alloys_of,reading,source,alloys,reports,rate_contradicted,rate_supported,gap,low,high
+half that decides,raw answers,"the model, learned from papers of all years",88,232,42.0,70.4,27.9,3.4,52.4
+half that decides,raw answers,"the same, fitted again on another machine",88,232,39.3,71.5,31.8,7.1,56.5
+half that decides,raw answers,"the same, judging only the reports of an alloy's first year",88,91,41.3,71.1,29.0,3.5,54.5
+half that decides,raw answers,"vote of the nearest alloys, papers of all years",88,232,40.5,73.0,28.9,7.3,50.5
+half that decides,raw answers,"the model, learned from papers up to the year of the report",85,225,44.4,71.8,25.3,2.0,48.7
+half that decides,raw answers,"vote of the nearest alloys, papers up to the year of the report",85,225,64.6,67.0,-3.3,-26.3,19.6
+half that decides,published table,"the model, learned from papers of all years",72,209,44.0,72.7,20.4,-3.4,44.2
+half that decides,published table,"the same, fitted again on another machine",72,209,40.6,74.1,26.0,1.1,50.9
+half that decides,published table,"the same, judging only the reports of an alloy's first year",72,75,44.0,73.2,20.7,-3.7,45.0
+half that decides,published table,"vote of the nearest alloys, papers of all years",72,209,47.9,73.6,20.7,-2.2,43.5
+half that decides,published table,"the model, learned from papers up to the year of the report",68,201,57.8,70.5,9.4,-11.6,30.4
+half that decides,published table,"vote of the nearest alloys, papers up to the year of the report",68,201,64.2,69.6,4.0,-18.2,26.3
+all alloys,raw answers,"the model, learned from papers of all years",212,556,43.5,74.6,25.6,12.0,39.3
+all alloys,raw answers,"the same, fitted again on another machine",212,556,41.9,75.6,28.5,15.2,41.9
+all alloys,raw answers,"the same, judging only the reports of an alloy's first year",212,224,43.4,75.6,26.7,13.4,40.0
+all alloys,raw answers,"vote of the nearest alloys, papers of all years",212,556,45.5,74.6,22.5,8.4,36.5
+all alloys,raw answers,"the model, learned from papers up to the year of the report",206,545,43.2,76.2,25.7,12.6,38.8
+all alloys,raw answers,"vote of the nearest alloys, papers up to the year of the report",206,545,56.8,73.9,10.6,-0.8,22.0
+all alloys,published table,"the model, learned from papers of all years",162,474,41.5,74.9,24.4,10.4,38.4
+all alloys,published table,"the same, fitted again on another machine",162,474,40.4,75.5,26.3,12.3,40.3
+all alloys,published table,"the same, judging only the reports of an alloy's first year",162,172,42.0,76.1,24.6,10.9,38.4
+all alloys,published table,"vote of the nearest alloys, papers of all years",162,474,42.8,75.1,23.6,10.1,37.0
+all alloys,published table,"the model, learned from papers up to the year of the report",154,462,43.3,73.4,19.6,4.9,34.4
+all alloys,published table,"vote of the nearest alloys, papers up to the year of the report",154,462,54.1,72.7,11.1,-0.2,22.5

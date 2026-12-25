@@ -1,0 +1,7 @@
+state in one paper,state in the other,disagree as read,half width,disagree repaired,half width,alloys,reports
+cast,cast,42.0,6.8,30.3,9.7,194,1222
+heat,heat,33.5,10.6,18.8,14.8,67,496
+powder,powder,56.7,10.1,50.2,13.7,74,598
+cast,heat,39.7,8.0,27.2,11.3,117,533
+cast,powder,56.8,6.8,50.3,9.4,128,631
+heat,powder,55.9,9.8,49.1,13.4,64,541

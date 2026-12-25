@@ -1,0 +1,81 @@
+predictor,share of the reports repeated,share of the unconfirmed reports found
+the model,0.05,0.0853
+the model,0.1,0.1966
+the model,0.15,0.3109
+the model,0.2,0.409
+the model,0.25,0.4621
+the model,0.3,0.5237
+the model,0.35,0.6117
+the model,0.4,0.6602
+the model,0.45,0.6892
+the model,0.5,0.7283
+the model,0.55,0.7632
+the model,0.6,0.8097
+the model,0.65,0.8325
+the model,0.7,0.8431
+the model,0.75,0.8983
+the model,0.8,0.9243
+the model,0.85,0.9493
+the model,0.9,0.9731
+the model,0.95,0.9909
+the model,1.0,1.0
+nearest alloys,0.05,0.0872
+nearest alloys,0.1,0.177
+nearest alloys,0.15,0.3104
+nearest alloys,0.2,0.3883
+nearest alloys,0.25,0.4231
+nearest alloys,0.3,0.4599
+nearest alloys,0.35,0.5659
+nearest alloys,0.4,0.5852
+nearest alloys,0.45,0.6016
+nearest alloys,0.5,0.6417
+nearest alloys,0.55,0.6998
+nearest alloys,0.6,0.7522
+nearest alloys,0.65,0.7839
+nearest alloys,0.7,0.8377
+nearest alloys,0.75,0.9011
+nearest alloys,0.8,0.915
+nearest alloys,0.85,0.9244
+nearest alloys,0.9,0.9442
+nearest alloys,0.95,0.9486
+nearest alloys,1.0,1.0
+forest,0.05,0.0853
+forest,0.1,0.1966
+forest,0.15,0.3109
+forest,0.2,0.409
+forest,0.25,0.4621
+forest,0.3,0.5237
+forest,0.35,0.6117
+forest,0.4,0.6602
+forest,0.45,0.6892
+forest,0.5,0.7283
+forest,0.55,0.7632
+forest,0.6,0.8097
+forest,0.65,0.8325
+forest,0.7,0.8431
+forest,0.75,0.8983
+forest,0.8,0.9243
+forest,0.85,0.9493
+forest,0.9,0.9731
+forest,0.95,0.9909
+forest,1.0,1.0
+logistic regression,0.05,0.1093
+logistic regression,0.1,0.2274
+logistic regression,0.15,0.3341
+logistic regression,0.2,0.3928
+logistic regression,0.25,0.4636
+logistic regression,0.3,0.5309
+logistic regression,0.35,0.586
+logistic regression,0.4,0.6234
+logistic regression,0.45,0.6678
+logistic regression,0.5,0.7382
+logistic regression,0.55,0.7824
+logistic regression,0.6,0.8218
+logistic regression,0.65,0.8484
+logistic regression,0.7,0.8927
+logistic regression,0.75,0.9191
+logistic regression,0.8,0.963
+logistic regression,0.85,0.9655
+logistic regression,0.9,0.9833
+logistic regression,0.95,0.9929
+logistic regression,1.0,1.0

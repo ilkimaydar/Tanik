@@ -1,0 +1,441 @@
+{
+"best": [
+[
+"boosting",
+0,
+17,
+0.646349,
+{
+"tables": "AB",
+"weight": "alloy",
+"inputs": "both",
+"rate": 0.024884229378423283,
+"rounds": 200,
+"leaves": 7,
+"leaf": 10,
+"l2": 0.04975684307771814
+}
+],
+[
+"boosting",
+1,
+32,
+0.646151,
+{
+"tables": "AB",
+"weight": "root",
+"inputs": "both",
+"rate": 0.02893252436043185,
+"rounds": 200,
+"leaves": 15,
+"leaf": 5,
+"l2": 0.0037588888891166923
+}
+],
+[
+"boosting",
+2,
+32,
+0.654154,
+{
+"tables": "AB",
+"weight": "root",
+"inputs": "both",
+"rate": 0.02893252436043185,
+"rounds": 200,
+"leaves": 15,
+"leaf": 5,
+"l2": 0.0037588888891166923
+}
+],
+[
+"boosting",
+3,
+32,
+0.639633,
+{
+"tables": "AB",
+"weight": "root",
+"inputs": "both",
+"rate": 0.02893252436043185,
+"rounds": 200,
+"leaves": 15,
+"leaf": 5,
+"l2": 0.0037588888891166923
+}
+],
+[
+"boosting",
+4,
+17,
+0.644417,
+{
+"tables": "AB",
+"weight": "alloy",
+"inputs": "both",
+"rate": 0.024884229378423283,
+"rounds": 200,
+"leaves": 7,
+"leaf": 10,
+"l2": 0.04975684307771814
+}
+],
+[
+"forest",
+0,
+8,
+0.655352,
+{
+"tables": "ABCM",
+"weight": "report",
+"inputs": "both",
+"trees": 300,
+"extra": true,
+"share": 0.4,
+"leaf": 3
+}
+],
+[
+"forest",
+1,
+8,
+0.657697,
+{
+"tables": "ABCM",
+"weight": "report",
+"inputs": "both",
+"trees": 300,
+"extra": true,
+"share": 0.4,
+"leaf": 3
+}
+],
+[
+"forest",
+2,
+8,
+0.664123,
+{
+"tables": "ABCM",
+"weight": "report",
+"inputs": "both",
+"trees": 300,
+"extra": true,
+"share": 0.4,
+"leaf": 3
+}
+],
+[
+"forest",
+3,
+8,
+0.651102,
+{
+"tables": "ABCM",
+"weight": "report",
+"inputs": "both",
+"trees": 300,
+"extra": true,
+"share": 0.4,
+"leaf": 3
+}
+],
+[
+"forest",
+4,
+1,
+0.660166,
+{
+"tables": "ABCM",
+"weight": "alloy",
+"inputs": "both",
+"trees": 300,
+"extra": false,
+"share": "sqrt",
+"leaf": 5
+}
+],
+[
+"logistic regression",
+0,
+38,
+0.598488,
+{
+"tables": "ABCM",
+"weight": "report",
+"inputs": "both",
+"c": 1.2454719566754748,
+"squares": true
+}
+],
+[
+"logistic regression",
+1,
+38,
+0.605297,
+{
+"tables": "ABCM",
+"weight": "report",
+"inputs": "both",
+"c": 1.2454719566754748,
+"squares": true
+}
+],
+[
+"logistic regression",
+2,
+38,
+0.604623,
+{
+"tables": "ABCM",
+"weight": "report",
+"inputs": "both",
+"c": 1.2454719566754748,
+"squares": true
+}
+],
+[
+"logistic regression",
+3,
+38,
+0.599979,
+{
+"tables": "ABCM",
+"weight": "report",
+"inputs": "both",
+"c": 1.2454719566754748,
+"squares": true
+}
+],
+[
+"logistic regression",
+4,
+38,
+0.60716,
+{
+"tables": "ABCM",
+"weight": "report",
+"inputs": "both",
+"c": 1.2454719566754748,
+"squares": true
+}
+],
+[
+"nearest alloys",
+0,
+7,
+0.604855,
+{
+"tables": "AB",
+"weight": "root",
+"inputs": "both",
+"distance": "descriptors",
+"k": 25,
+"power": 2.0
+}
+],
+[
+"nearest alloys",
+1,
+7,
+0.608854,
+{
+"tables": "AB",
+"weight": "root",
+"inputs": "both",
+"distance": "descriptors",
+"k": 25,
+"power": 2.0
+}
+],
+[
+"nearest alloys",
+2,
+7,
+0.612409,
+{
+"tables": "AB",
+"weight": "root",
+"inputs": "both",
+"distance": "descriptors",
+"k": 25,
+"power": 2.0
+}
+],
+[
+"nearest alloys",
+3,
+7,
+0.598449,
+{
+"tables": "AB",
+"weight": "root",
+"inputs": "both",
+"distance": "descriptors",
+"k": 25,
+"power": 2.0
+}
+],
+[
+"nearest alloys",
+4,
+7,
+0.605284,
+{
+"tables": "AB",
+"weight": "root",
+"inputs": "both",
+"distance": "descriptors",
+"k": 25,
+"power": 2.0
+}
+],
+[
+"neural network",
+0,
+33,
+0.62222,
+{
+"tables": "ABCM",
+"weight": "alloy",
+"inputs": "both",
+"width": 128,
+"rate": 0.0014031554481757265,
+"decay": 2.1279285750617918e-05,
+"epochs": 20
+}
+],
+[
+"neural network",
+1,
+7,
+0.631111,
+{
+"tables": "AB",
+"weight": "report",
+"inputs": "descriptors",
+"width": 32,
+"rate": 0.007590161204542007,
+"decay": 1.9519008070589255e-05,
+"epochs": 40
+}
+],
+[
+"neural network",
+2,
+33,
+0.631285,
+{
+"tables": "ABCM",
+"weight": "alloy",
+"inputs": "both",
+"width": 128,
+"rate": 0.0014031554481757265,
+"decay": 2.1279285750617918e-05,
+"epochs": 20
+}
+],
+[
+"neural network",
+3,
+1,
+0.614832,
+{
+"tables": "ABCM",
+"weight": "root",
+"inputs": "descriptors",
+"width": 128,
+"rate": 0.0007137055385076373,
+"decay": 5.75327253872167e-06,
+"epochs": 40
+}
+],
+[
+"neural network",
+4,
+7,
+0.626202,
+{
+"tables": "AB",
+"weight": "report",
+"inputs": "descriptors",
+"width": 32,
+"rate": 0.007590161204542007,
+"decay": 1.9519008070589255e-05,
+"epochs": 40
+}
+],
+[
+"support vectors",
+0,
+0,
+0.626583,
+{
+"tables": "ABCM",
+"weight": "alloy",
+"inputs": "both",
+"c": 1.5112045535559675,
+"gamma": 1.5040614601734785
+}
+],
+[
+"support vectors",
+1,
+0,
+0.630714,
+{
+"tables": "ABCM",
+"weight": "alloy",
+"inputs": "both",
+"c": 1.5112045535559675,
+"gamma": 1.5040614601734785
+}
+],
+[
+"support vectors",
+2,
+0,
+0.634962,
+{
+"tables": "ABCM",
+"weight": "alloy",
+"inputs": "both",
+"c": 1.5112045535559675,
+"gamma": 1.5040614601734785
+}
+],
+[
+"support vectors",
+3,
+0,
+0.620376,
+{
+"tables": "ABCM",
+"weight": "alloy",
+"inputs": "both",
+"c": 1.5112045535559675,
+"gamma": 1.5040614601734785
+}
+],
+[
+"support vectors",
+4,
+0,
+0.633422,
+{
+"tables": "ABCM",
+"weight": "alloy",
+"inputs": "both",
+"c": 1.5112045535559675,
+"gamma": 1.5040614601734785
+}
+]
+],
+"winner": {
+"0": "forest",
+"1": "forest",
+"2": "forest",
+"3": "forest",
+"4": "forest"
+}
+}

@@ -1,0 +1,9 @@
+alloys_of,reading,source,alloys,reports,contradicted,rate_contradicted,rate_supported,gap,low,high
+half that decides,raw answers,the model (random forest),107,261,45,33.7,75.9,42.6,22.7,62.5
+half that decides,raw answers,vote of the nearest alloys,107,261,50,38.4,76.2,36.3,17.6,55.1
+half that decides,published table,the model (random forest),78,222,32,50.0,75.5,18.2,-4.9,41.3
+half that decides,published table,vote of the nearest alloys,78,222,38,55.9,75.3,14.2,-6.6,35.0
+all alloys,raw answers,the model (random forest),248,612,125,39.5,78.6,35.7,23.8,47.7
+all alloys,raw answers,vote of the nearest alloys,248,612,128,43.9,76.9,27.9,15.7,40.2
+all alloys,published table,the model (random forest),184,509,92,44.9,76.9,24.9,12.5,37.4
+all alloys,published table,vote of the nearest alloys,184,509,97,48.3,75.9,18.5,5.9,31.0

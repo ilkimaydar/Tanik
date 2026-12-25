@@ -1,0 +1,60 @@
+What a third paper says, all alloys                                                recount    stored
+any paper: the same class                                                         65.461    65.460 PASS
+any paper: same: third paper confirms it                                          76.903    76.900 PASS
+any paper: different: third sides with the paper                                  41.970    41.970 PASS
+any paper: different: third sides with the model                                  44.180    44.180 PASS
+any paper: different: paper minus model                                           -2.210    -2.210 PASS
+any paper, A without error: the same class                                        68.060    68.060 PASS
+any paper, A without error: same: third paper confirms it                         80.069    80.070 PASS
+any paper, A without error: different: third sides with the paper                 48.349    48.350 PASS
+any paper, A without error: different: third sides with the model                 42.495    42.490 PASS
+any paper, A without error: different: paper minus model                           5.855     5.850 PASS
+any paper, as read: the same class                                                60.518    60.520 PASS
+any paper, as read: same: third paper confirms it                                 70.062    70.060 PASS
+any paper, as read: different: third sides with the paper                         33.684    33.680 PASS
+any paper, as read: different: third sides with the model                         46.201    46.200 PASS
+any paper, as read: different: paper minus model                                 -12.517   -12.520 PASS
+right readings, B over A, other papers read by any                                 0.753     0.753 PASS 232 alloys
+right readings, B over A, other papers read by B                                   0.773     0.773 PASS 223 alloys
+right readings, B over A, other papers read by A                                   0.850     0.850 PASS 113 alloys
+The same, second half of the alloys
+any paper: the same class                                                         66.072    66.070 PASS
+any paper: same: third paper confirms it                                          74.754    74.750 PASS
+any paper: different: third sides with the paper                                  41.481    41.480 PASS
+any paper: different: third sides with the model                                  48.116    48.120 PASS
+any paper: different: paper minus model                                           -6.635    -6.640 PASS
+any paper, A without error: the same class                                        69.729    69.730 PASS
+any paper, A without error: same: third paper confirms it                         78.655    78.650 PASS
+any paper, A without error: different: third sides with the paper                 49.048    49.050 PASS
+any paper, A without error: different: third sides with the model                 47.085    47.080 PASS
+any paper, A without error: different: paper minus model                           1.964     1.960 PASS
+any paper, as read: the same class                                                60.297    60.300 PASS
+any paper, as read: same: third paper confirms it                                 67.305    67.300 PASS
+any paper, as read: different: third sides with the paper                         32.303    32.300 PASS
+any paper, as read: different: third sides with the model                         48.883    48.880 PASS
+any paper, as read: different: paper minus model                                 -16.580   -16.580 PASS
+right readings, B over A, other papers read by any                                 0.743     0.743 PASS 109 alloys
+right readings, B over A, other papers read by B                                   0.766     0.766 PASS 107 alloys
+right readings, B over A, other papers read by A                                   0.753     0.753 PASS 47 alloys
+Looked at after both openings, all alloys
+lead, lattice, any, equal readers, all alloys                                      4.637     4.640 PASS 745 alloys
+lead, lattice, well read, equal readers, all alloys                               -0.910    -0.910 PASS 530 alloys
+lead, lattice, read by people, equal readers, all alloys                          -0.681    -0.680 PASS 276 alloys
+lead, lattice, any, A without error, all alloys                                    3.646     3.650 PASS 745 alloys
+lead, lattice, well read, A without error, all alloys                              0.728     0.730 PASS 530 alloys
+lead, lattice, read by people, A without error, all alloys                        -3.239    -3.240 PASS 276 alloys
+lead, lattice, any, B without error, all alloys                                    5.482     5.480 PASS 745 alloys
+lead, lattice, well read, B without error, all alloys                             -2.900    -2.900 PASS 530 alloys
+lead, lattice, read by people, B without error, all alloys                        -0.047    -0.050 PASS 276 alloys
+lead, further, any, equal readers, all alloys                                     -3.264    -3.260 PASS 745 alloys
+lead, further, well read, equal readers, all alloys                               -6.611    -6.610 PASS 530 alloys
+lead, further, read by people, equal readers, all alloys                          -8.859    -8.860 PASS 276 alloys
+lead, further, any, A without error, all alloys                                   -5.568    -5.570 PASS 745 alloys
+lead, further, well read, A without error, all alloys                             -3.356    -3.360 PASS 530 alloys
+lead, further, read by people, A without error, all alloys                       -15.046   -15.050 PASS 276 alloys
+lead, further, any, B without error, all alloys                                   -1.928    -1.930 PASS 745 alloys
+lead, further, well read, B without error, all alloys                            -10.100   -10.100 PASS 530 alloys
+lead, further, read by people, B without error, all alloys                        -4.402    -4.400 PASS 276 alloys
+alloys with one paper and one class                                             4502.000  4502.000 PASS
+of them contradicted by the model                                               1494.000  1494.000 PASS
+failed 0

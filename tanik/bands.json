@@ -1,0 +1,50 @@
+{
+ "edges": [
+  0.364,
+  0.598,
+  0.747,
+  0.853
+ ],
+ "confirmed": [
+  26,
+  60,
+  79,
+  81,
+  90
+ ],
+ "far": 1.54,
+ "weight": [
+  50.5,
+  48.6,
+  50.6,
+  47.3,
+  51.0
+ ],
+ "vote": {
+  "edges": [
+   0.342,
+   0.545,
+   0.686,
+   0.8
+  ],
+  "confirmed": [
+   31,
+   59,
+   76,
+   85,
+   86
+  ],
+  "weight": [
+   50.1,
+   50.5,
+   47.3,
+   49.7,
+   50.5
+  ]
+ },
+ "alloys": 248,
+ "same class as the model of the study": 88.3,
+ "right": 68.4,
+ "right, model of the study": 65.6,
+ "another paper": 64.8
+}

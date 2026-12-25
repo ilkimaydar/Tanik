@@ -1,0 +1,5 @@
+where,alloys,reports,difference,low,high
+"test half, raw answers",85,225,28.672094303,4.122559027,53.22162958
+"test half, published table",68,201,5.383084624,-19.444945693,30.211114941
+"all alloys, raw answers",206,545,15.090576565,1.895533318,28.285619812
+"all alloys, published table",154,462,8.47779805,-5.812628667,22.768224766

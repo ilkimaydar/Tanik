@@ -1,0 +1,52 @@
+pairs,classes,seen,half width,repaired,half width,alloys,reports,pairs of papers
+all repeated alloys,four,47.3,4.7,36.7,7.1,311,3221,857116
+both read by A,four,34.0,9.5,18.3,13.8,72,584,52162
+both read by B,four,51.4,5.1,42.4,7.5,256,2699,638436
+"one read by A, one by B",four,40.1,6.7,26.7,10.0,168,2185,173095
+both read by people,four,39.5,18.4,37.0,20.5,30,160,2486
+both cast,four,42.3,6.1,29.7,9.2,188,1512,158718
+both annealed or worked,four,34.9,11.3,19.6,16.2,51,427,34380
+both powder routes,four,54.4,10.1,46.5,14.2,67,663,67784
+two papers,four,45.7,8.8,34.4,12.5,121,242,242
+three to five papers,four,49.3,7.0,39.4,10.0,113,410,998
+six to twenty papers,four,46.9,6.5,36.2,9.4,59,599,6154
+more than twenty papers,four,46.6,9.0,35.7,12.8,18,1970,849722
+equal parts,four,47.8,6.4,37.4,9.3,158,2580,849774
+other parts,four,46.7,6.7,35.9,9.8,153,641,7342
+papers with an author in common,four,30.8,5.6,13.9,9.0,224,1818,10204
+reports after 2019,four,48.4,4.9,38.2,7.4,267,2780,634414
+reports up to 2019,four,36.2,13.9,21.3,19.6,39,299,17126
+all repeated alloys,lattice,32.7,5.4,29.4,6.0,311,3221,857116
+both read by A,lattice,13.0,7.1,8.1,8.0,72,584,52162
+both read by B,lattice,35.0,6.1,31.9,6.8,256,2699,638436
+"one read by A, one by B",lattice,28.7,6.9,25.1,7.6,168,2185,173095
+both read by people,lattice,19.0,16.3,17.8,16.9,30,160,2486
+both cast,lattice,26.5,7.0,22.7,7.7,188,1512,158718
+both annealed or worked,lattice,11.7,8.1,6.8,9.0,51,427,34380
+both powder routes,lattice,41.4,10.8,38.7,11.7,67,663,67784
+two papers,lattice,32.6,8.4,29.3,9.2,121,242,242
+three to five papers,lattice,34.4,7.7,31.2,8.4,113,410,998
+six to twenty papers,lattice,29.7,6.6,26.1,7.3,59,599,6154
+more than twenty papers,lattice,33.0,11.1,29.7,12.1,18,1970,849722
+equal parts,lattice,32.8,7.4,29.5,8.1,158,2580,849774
+other parts,lattice,32.6,7.1,29.3,7.8,153,641,7342
+papers with an author in common,lattice,16.1,4.8,11.5,5.5,224,1818,10204
+reports after 2019,lattice,34.4,5.9,31.2,6.5,267,2780,634414
+reports up to 2019,lattice,22.5,12.3,18.4,13.4,39,299,17126
+all repeated alloys,further,32.0,4.3,22.1,7.4,311,3221,857116
+both read by A,further,27.6,9.1,15.3,14.7,72,584,52162
+both read by B,further,36.2,4.8,28.6,7.9,256,2699,638436
+"one read by A, one by B",further,26.9,5.6,14.2,9.6,168,2185,173095
+both read by people,further,26.4,14.5,23.9,17.2,30,160,2486
+both cast,further,30.0,5.6,18.9,9.3,188,1512,158718
+both annealed or worked,further,30.1,11.3,19.2,17.9,51,427,34380
+both powder routes,further,36.6,9.8,29.2,15.3,67,663,67784
+two papers,further,26.7,7.7,13.8,12.7,121,242,242
+three to five papers,further,36.7,6.2,29.4,9.9,113,410,998
+six to twenty papers,further,35.1,5.6,27.0,9.1,59,599,6154
+more than twenty papers,further,28.2,6.1,16.3,10.3,18,1970,849722
+equal parts,further,37.4,5.5,30.5,8.8,158,2580,849774
+other parts,further,26.5,5.9,13.5,10.1,153,641,7342
+papers with an author in common,further,24.2,4.9,10.0,8.9,224,1818,10204
+reports after 2019,further,33.5,4.6,24.4,7.8,267,2780,634414
+reports up to 2019,further,23.1,10.9,8.3,17.6,39,299,17126

@@ -1,0 +1,26 @@
+                                            recount  package
+share of right readings, A (one digit)        89.50    89.50 PASS
+share of right readings, B (one digit)        89.50    89.50 PASS
+share of right readings, people (one digit)    85.20    85.20 PASS
+H1 any, lead                                  -0.38    -0.38 PASS
+H1 any, two standard errors of sampling        4.55     4.55 PASS
+H1 any, another paper                         65.84    65.84 PASS
+H1 any, alloys                               396.00   396.00 PASS
+H1 well read, lead                            -6.02    -6.02 PASS
+H1 well read, two standard errors of sampling     5.84     5.84 PASS
+H1 well read, another paper                   71.36    71.36 PASS
+H1 well read, alloys                         285.00   285.00 PASS
+H1 read by people, lead                      -11.95   -11.95 PASS
+H1 read by people, two standard errors of sampling     7.22     7.22 PASS
+H1 read by people, another paper              69.86    69.86 PASS
+H1 read by people, alloys                    146.00   146.00 PASS
+H2, lead                                       0.69     0.69 PASS
+H2, two standard errors of sampling            5.93     5.93 PASS
+H2, another paper                             72.48    72.48 PASS
+H2, alloys                                   198.00   198.00 PASS
+H3                                            33.04    33.04 PASS
+H4                                            -1.22    -1.22 PASS
+H4, two standard errors of sampling            8.05     8.05 PASS
+disagreement as read (one digit)              42.30    42.30 PASS
+disagreement repaired (one digit)             34.20    34.20 PASS
+largest difference 0.0049

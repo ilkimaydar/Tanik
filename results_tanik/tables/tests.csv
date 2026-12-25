@@ -1,0 +1,5 @@
+question,measured,yes_if,no_if,value,low,high,alloys,outcome
+Does the model foretell the next report at most five points worse than another paper does?,model minus paper,above -5,below -5,2.3,-3.2,7.8,349,stayed open
+Between cast alloys: does another paper foretell clearly better than the model?,model minus paper,below 0,"from -5 on, and not below 0",3.0,-4.2,10.1,194,no
+Are reports that the model contradicts confirmed less often than others of the same class?,supported minus contradicted,above 0,"below 10, and not above 0",42.6,22.7,62.5,107,yes
+Do two papers agree more often if both alloys were processed alike?,same minus other processing,above 0,below 0,4.3,-4.7,13.3,132,stayed open

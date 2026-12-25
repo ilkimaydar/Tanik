@@ -1,0 +1,161 @@
+{
+"made_up": 7,
+"lines": {
+"A: no alloy of three elements": 195,
+"A: no formula": 77,
+"A: no phases": 80,
+"A: used": 4256,
+"B: no alloy of three elements": 349,
+"B: no phases": 381,
+"B: used": 11182,
+"C: no alloy of three elements": 1,
+"C: no formula": 10,
+"C: no paper": 1,
+"C: used": 1349,
+"M: no phases": 143,
+"M: used": 1402
+},
+"answers_of_B": {
+"answers read": 4360,
+"entries": 13356,
+"with phases": 11511,
+"no formula": 818,
+"a phase without its structure": 362,
+"phases not said or guessed": 401,
+"calculated": 555,
+"answer without a readable table": 192,
+"repeats the example of the question": 56,
+"a single phase, not an alloy": 15
+},
+"lines_of_the_table_of_B": {
+"used": 10335,
+"no formula": 770,
+"no phases": 442,
+"no alloy of three elements": 333
+},
+"sets": {
+"A or B": {
+"units": 12570,
+"papers": 5063,
+"alloys": 5424,
+"alloys_with_independent_papers": 753,
+"reports_on_them": 6886,
+"alloys_with_three_or_more": 437,
+"papers_reporting_them": 3815,
+"pairs": 1235846
+},
+"A": {
+"units": 3933,
+"papers": 1995,
+"alloys": 2511,
+"alloys_with_independent_papers": 184,
+"reports_on_them": 1348,
+"alloys_with_three_or_more": 100,
+"papers_reporting_them": 1072,
+"pairs": 78934
+},
+"B": {
+"units": 9508,
+"papers": 3939,
+"alloys": 3694,
+"alloys_with_independent_papers": 610,
+"reports_on_them": 5667,
+"alloys_with_three_or_more": 361,
+"papers_reporting_them": 3129,
+"pairs": 926648
+},
+"C": {
+"units": 603,
+"papers": 237,
+"alloys": 426,
+"alloys_with_independent_papers": 32,
+"reports_on_them": 172,
+"alloys_with_three_or_more": 19,
+"papers_reporting_them": 139,
+"pairs": 1774
+},
+"M": {
+"units": 724,
+"papers": 239,
+"alloys": 555,
+"alloys_with_independent_papers": 48,
+"reports_on_them": 198,
+"alloys_with_three_or_more": 28,
+"papers_reporting_them": 135,
+"pairs": 1160
+},
+"A or B, first half": {
+"units": 6300,
+"papers": 3370,
+"alloys": 2788,
+"alloys_with_independent_papers": 394,
+"reports_on_them": 3424,
+"alloys_with_three_or_more": 226,
+"papers_reporting_them": 2285,
+"pairs": 334250
+},
+"A or B, second half": {
+"units": 6270,
+"papers": 3444,
+"alloys": 2636,
+"alloys_with_independent_papers": 359,
+"reports_on_them": 3462,
+"alloys_with_three_or_more": 211,
+"papers_reporting_them": 2399,
+"pairs": 901596
+}
+},
+"ways": {
+"any (A or B)": {
+"alloys": 753,
+"reports": 6886
+},
+"well read (A or C)": {
+"alloys": 480,
+"reports": 5568
+},
+"read by people (C or M)": {
+"alloys": 257,
+"reports": 4595
+},
+"reports that people or two readers read, against A or B": {
+"alloys": 361,
+"reports": 1069
+}
+},
+"read_twice": {
+"AB": 871,
+"AC": 185,
+"AM": 173,
+"BC": 19,
+"BM": 14,
+"CM": 253,
+"A and people": 265,
+"all with A or B and people": 275
+},
+"cast": {
+"units": 6053,
+"papers": 2102,
+"alloys": 3117,
+"alloys_with_independent_papers": 385,
+"reports_on_them": 2745,
+"alloys_with_three_or_more": 206,
+"papers_reporting_them": 1455,
+"pairs": 163586
+},
+"states": {
+"powder": 2678,
+"heat": 3493,
+"cast": 7200,
+"film": 360,
+"not said": 1311
+},
+"papers": {
+"all": 5347,
+"year_known": 5340,
+"reviews": 145,
+"authors_known": 5339,
+"after_2019": 4418,
+"pairs_with_common_author": 9122
+}
+}

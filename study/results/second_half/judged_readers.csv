@@ -1,0 +1,9 @@
+first reader,second reader,other papers read by,beyond chance with the first,beyond chance with the second,ratio second over first,low,high,alloys,reports
+A,B,any,52.9,39.3,0.74,0.6,0.88,109,283
+A,B,A,62.4,46.9,0.75,0.54,0.96,47,218
+A,B,B,51.1,39.2,0.77,0.62,0.91,107,281
+A,B,people,73.9,46.6,0.63,0.43,0.83,37,190
+A,people,any,43.2,41.1,0.95,0.76,1.15,38,69
+A,people,A,83.6,83.8,1.0,0.82,1.19,22,53
+A,people,B,33.0,32.5,0.98,0.72,1.25,35,65
+A,people,people,64.1,66.8,1.04,0.74,1.35,16,46

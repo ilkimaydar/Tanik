@@ -1,0 +1,47 @@
+test half, raw answers     the model                            gap=42.58 low=22.68 high=62.48 PASS
+test half, raw answers     nearest alloys                       gap=36.35 low=17.57 high=55.12 PASS
+test half, raw answers     A later papers, the model            gap=27.87 low=3.39 high=52.36 PASS
+test half, raw answers     B first report, the model            gap=29.03 low=3.55 high=54.51 PASS
+test half, raw answers     C later papers, vote up to the year  gap=-3.32 low=-26.27 high=19.62 PASS
+test half, raw answers     D later papers, vote from all papers gap=28.91 low=7.27 high=50.55 PASS
+test half, raw answers     E later papers, the model up to the year gap=25.35 low=1.98 high=48.71 PASS
+test half, raw answers     A' later papers, the model fitted here gap=31.76 low=7.05 high=56.47 PASS
+test half, raw answers     E minus C                            difference=28.67 low=4.12 high=53.22 PASS
+test half, raw answers     model minus nearest alloys           difference=6.23 low=-10.20 high=22.66 PASS
+test half, raw answers     model minus best published rule      difference=27.37 low=-0.39 high=55.13 PASS
+all alloys, raw answers    the model                            gap=35.72 low=23.76 high=47.67 PASS
+all alloys, raw answers    nearest alloys                       gap=27.95 low=15.67 high=40.22 PASS
+all alloys, raw answers    A later papers, the model            gap=25.63 low=11.99 high=39.27 PASS
+all alloys, raw answers    B first report, the model            gap=26.73 low=13.42 high=40.05 PASS
+all alloys, raw answers    C later papers, vote up to the year  gap=10.59 low=-0.78 high=21.95 PASS
+all alloys, raw answers    D later papers, vote from all papers gap=22.47 low=8.44 high=36.51 PASS
+all alloys, raw answers    E later papers, the model up to the year gap=25.68 low=12.55 high=38.81 PASS
+all alloys, raw answers    A' later papers, the model fitted here gap=28.55 low=15.18 high=41.91 PASS
+all alloys, raw answers    E minus C                            difference=15.09 low=1.90 high=28.29 PASS
+all alloys, raw answers    model minus nearest alloys           difference=7.77 low=-3.22 high=18.76 PASS
+all alloys, raw answers    model minus best published rule      difference=23.60 low=6.88 high=40.32 PASS
+test half, published table the model                            gap=18.21 low=-4.93 high=41.34 PASS
+test half, published table nearest alloys                       gap=14.20 low=-6.56 high=34.97 PASS
+test half, published table A later papers, the model            gap=20.40 low=-3.38 high=44.19 PASS
+test half, published table B first report, the model            gap=20.67 low=-3.68 high=45.02 PASS
+test half, published table C later papers, vote up to the year  gap=4.02 low=-18.24 high=26.28 PASS
+test half, published table D later papers, vote from all papers gap=20.66 low=-2.15 high=43.47 PASS
+test half, published table E later papers, the model up to the year gap=9.40 low=-11.62 high=30.42 PASS
+test half, published table A' later papers, the model fitted here gap=26.03 low=1.13 high=50.92 PASS
+test half, published table E minus C                            difference=5.38 low=-19.44 high=30.21 PASS
+test half, published table model minus nearest alloys           difference=4.00 low=-7.99 high=16.00 PASS
+test half, published table model minus best published rule      difference=-0.46 low=-27.49 high=26.57 PASS
+all alloys, published table the model                            gap=24.94 low=12.46 high=37.43 PASS
+all alloys, published table nearest alloys                       gap=18.46 low=5.88 high=31.04 PASS
+all alloys, published table A later papers, the model            gap=24.39 low=10.42 high=38.37 PASS
+all alloys, published table B first report, the model            gap=24.64 low=10.92 high=38.36 PASS
+all alloys, published table C later papers, vote up to the year  gap=11.14 low=-0.22 high=22.50 PASS
+all alloys, published table D later papers, vote from all papers gap=23.56 low=10.14 high=36.98 PASS
+all alloys, published table E later papers, the model up to the year gap=19.62 low=4.88 high=34.36 PASS
+all alloys, published table A' later papers, the model fitted here gap=26.29 low=12.31 high=40.27 PASS
+all alloys, published table E minus C                            difference=8.48 low=-5.81 high=22.77 PASS
+all alloys, published table model minus nearest alloys           difference=6.48 low=-1.85 high=14.81 PASS
+all alloys, published table model minus best published rule      difference=9.22 low=-8.69 high=27.13 PASS
+2489 votes counted here (years in which the alloy has a paper), 2489 of them in the table of the first program, 0 name another class
+largest difference of a share 1.1956653656053362e-07 votes with a share that differs by more than 1e-5: 0
+44 PASS, 0 FAIL, largest difference 5e-10

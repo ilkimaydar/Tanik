@@ -1,0 +1,57 @@
+{
+ "name": "Tanik",
+ "package": "tanik",
+ "summary": "what papers name as the phases of an alloy, what similar alloys say, and which reports to check first",
+ "version": "0.1.0",
+ "year": 2026,
+ "license": "MIT",
+ "license_texts": "CC-BY-4.0",
+ "authors": [
+  {
+   "family": "Aydar",
+   "given": "Ilkim",
+   "affiliation": "University of the District of Columbia"
+  }
+ ],
+ "keywords": [
+  "high-entropy alloys",
+  "phases",
+  "reproducibility",
+  "literature data",
+  "label noise"
+ ],
+ "python": ">=3.10",
+ "needs": [
+  "numpy>=1.24",
+  "scikit-learn>=1.3"
+ ],
+ "dev": [
+  "matplotlib>=3.7",
+  "pytest>=7",
+  "hypothesis>=6",
+  "scipy>=1.10"
+ ],
+ "packages": [
+  "tanik"
+ ],
+ "package_data": {
+  "tanik": [
+   "alloys.csv",
+   "elements.json",
+   "bands.json",
+   "LICENSE_matminer.txt"
+  ]
+ },
+ "notebooks": [
+  "Quickstart",
+  "Benchmarks"
+ ],
+ "addresses": {
+  "github": "https://github.com/ilkimaydar/Tanik",
+  "pypi": "",
+  "arxiv": "",
+  "doi_preprint": "",
+  "doi_software": "",
+  "space": "https://huggingface.co/spaces/ilkimaydar/Tanik-demo"
+ }
+}

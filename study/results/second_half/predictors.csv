@@ -1,0 +1,18 @@
+predictor,right,half width,minus another paper,half width,low,high,alloys
+the model,65.7,4.8,2.3,5.5,-3.2,7.8,349
+logistic regression,64.1,5.2,0.7,5.6,-4.9,6.3,349
+support vectors,66.2,4.9,2.8,5.4,-2.6,8.2,349
+forest,65.7,4.8,2.3,5.5,-3.2,7.8,349
+boosting,66.9,4.9,3.5,5.4,-1.9,8.9,349
+neural network,64.8,4.8,1.4,5.7,-4.3,7.0,349
+nearest alloys,63.3,5.0,-0.2,6.1,-6.3,6.0,349
+refitted rule,51.6,5.3,-11.8,6.9,-18.8,-4.9,349
+Omega and size,49.9,6.4,-13.6,7.8,-21.3,-5.8,349
+enthalpy and size,48.2,6.1,-15.3,7.9,-23.2,-7.4,349
+entropy over size,44.4,5.3,-19.1,7.8,-26.9,-11.3,349
+packing,50.8,5.5,-12.7,7.2,-19.9,-5.5,349
+first window,44.4,5.5,-19.1,8.0,-27.1,-11.1,349
+electrons alone,44.8,6.5,-18.7,8.4,-27.1,-10.2,349
+commonest class,36.6,5.7,-26.9,8.7,-35.6,-18.2,349
+always O,36.6,,-26.9,,,,349
+another paper,63.5,6.4,0,,,,349

@@ -1,0 +1,27 @@
+variant,lead,half width,low,high,another paper,the predictor,alloys
+main result,-0.4,4.7,-5.1,4.3,65.8,65.5,396
+second report well read (A or people),-6.0,6.0,-12.0,-0.0,71.4,65.3,285
+second report read by people,-11.9,8.9,-20.8,-3.1,69.9,57.9,146
+both reports read by A,-6.0,8.4,-14.4,2.4,84.4,78.4,110
+both reports read by B,-0.0,5.5,-5.5,5.5,61.6,61.6,305
+"second report read by A, foretold report read by B",-4.5,6.6,-11.1,2.0,69.4,64.9,245
+"second report read by B, foretold report read by A",1.2,7.4,-6.1,8.6,69.3,70.5,245
+"second report read alike by two collections, as read",1.8,8.4,-6.6,10.2,67.8,69.6,141
+no repair of misreadings,3.5,3.8,-0.3,7.3,57.7,61.2,396
+"A without error, all differences put on the other",-2.7,5.5,-8.2,2.7,70.0,67.2,396
+"B without error, all differences put on the other",1.2,4.2,-3.0,5.5,63.0,64.2,396
+people set to right in 93 of 100,0.9,4.7,-3.8,5.7,63.5,64.4,396
+people set to right in 97 of 100,1.0,4.3,-3.3,5.3,63.5,64.5,396
+people set to right in 100 of 100,0.6,4.4,-3.9,5.0,64.3,64.9,396
+misreadings follow the table of A against B,-0.1,4.8,-4.9,4.7,65.2,65.1,396
+misreadings fall on the usual classes,-0.3,4.7,-5.0,4.4,65.6,65.3,396
+without papers of the development table,-0.7,4.8,-5.5,4.1,66.0,65.3,386
+without papers that report more than 20 alloys,-0.4,4.7,-5.1,4.3,65.8,65.5,396
+only papers after 2019,-0.7,5.3,-6.0,4.6,63.4,62.8,325
+only papers up to 2019,-2.0,11.3,-13.3,9.3,79.9,77.9,60
+papers with an author in common count as well,-4.6,4.6,-9.2,-0.1,71.4,66.8,533
+equal parts,-0.2,7.1,-7.4,6.9,64.6,64.4,151
+other parts,-0.5,6.0,-6.5,5.6,66.6,66.1,245
+"rule on Omega and size, reports younger than the rule",-11.7,6.6,-18.3,-5.1,66.2,54.4,390
+"rule on Omega and size, all reports",-11.2,6.5,-17.7,-4.7,65.8,54.6,396
+nearest alloys,-2.4,4.9,-7.3,2.5,65.8,63.4,396

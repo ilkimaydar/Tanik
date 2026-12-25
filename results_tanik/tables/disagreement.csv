@@ -1,0 +1,18 @@
+pairs,alloys,as_read,repaired,half,lattice,lattice_half,further,further_half
+all repeated alloys,745,44.3,35.2,5.6,24.7,5.1,24.1,4.8
+both read by collection A,182,30.0,16.6,8.4,8.4,5.3,10.0,8.4
+both read by collection B,594,47.5,39.4,6.2,27.0,5.7,28.7,5.2
+"one read by A, one by B",453,39.5,28.9,6.7,19.4,5.5,16.8,6.1
+"both read by people (C, M)",70,34.1,24.3,16.3,13.5,10.4,13.9,15.7
+both cast,392,39.4,28.9,8.8,21.8,7.2,17.4,7.0
+both annealed or worked,135,37.2,26.0,9.6,10.7,7.1,24.4,9.5
+both powder routes,146,56.5,51.0,10.4,35.3,9.9,36.1,10.3
+two papers,310,46.8,38.4,7.9,27.8,6.9,25.6,7.4
+three to five papers,272,41.3,31.3,6.5,21.5,5.7,23.9,6.3
+six to twenty papers,120,43.9,34.7,8.8,23.1,6.8,21.6,7.0
+more than twenty papers,43,46.5,38.1,11.6,26.5,11.7,21.7,8.4
+equal parts,285,46.5,38.0,8.8,28.2,8.3,31.0,7.6
+other parts,460,43.0,33.4,6.5,22.5,5.7,19.9,5.6
+papers with an author in common (left out everywhere else),568,30.1,16.7,5.9,9.0,4.0,14.2,5.3
+reports after 2019,625,46.1,37.5,5.8,27.5,5.5,26.0,5.0
+reports up to 2019,98,33.4,21.0,14.6,13.8,10.9,12.4,11.8

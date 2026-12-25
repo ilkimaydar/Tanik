@@ -1,0 +1,1118 @@
+{
+ "pairs without a prediction": 0,
+ "readers": {
+  "A with B": [
+   77.1,
+   3.6,
+   1118
+  ],
+  "A with C": [
+   80.4,
+   6.8,
+   187
+  ],
+  "A with M": [
+   79.3,
+   10.1,
+   171
+  ],
+  "C with M": [
+   84.0,
+   7.2,
+   253
+  ],
+  "B with C": [
+   54.6,
+   36.4,
+   27
+  ],
+  "B with M": [
+   66.0,
+   45.0,
+   17
+  ],
+  "A with people": [
+   78.8,
+   6.6,
+   266
+  ],
+  "B with people": [
+   49.5,
+   33.0,
+   36
+  ]
+ },
+ "share of right readings": {
+  "A": 87.8,
+  "B": 87.8,
+  "people": 89.8
+ },
+ "table": {
+  "lines": 15205,
+  "units": 13130,
+  "alloys": 6145,
+  "papers": 5082,
+  "units_A": 3875,
+  "units_B": 9579,
+  "units_C": 603,
+  "units_M": 724,
+  "reviews": 140,
+  "pairs_with_common_author": 9384
+ },
+ "H1 any": {
+  "value": 0.76,
+  "half": 3.6,
+  "low": -2.84,
+  "high": 4.37,
+  "sampling": 3.49,
+  "reading": 0.9,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 65.6,
+  "right_half": 4.3
+ },
+ "H1 well read": {
+  "value": -5.77,
+  "half": 4.46,
+  "low": -10.23,
+  "high": -1.31,
+  "sampling": 4.34,
+  "reading": 1.04,
+  "alloys": 530,
+  "reports": 5119,
+  "pairs": 294988,
+  "papers": 3286,
+  "another_paper": 71.45,
+  "another_paper_half": 6.27,
+  "right": 65.67,
+  "right_half": 5.48
+ },
+ "H1 read by people": {
+  "value": -4.7,
+  "half": 6.17,
+  "low": -10.87,
+  "high": 1.48,
+  "sampling": 5.25,
+  "reading": 3.24,
+  "alloys": 276,
+  "reports": 4192,
+  "pairs": 59446,
+  "papers": 2889,
+  "another_paper": 64.31,
+  "another_paper_half": 9.23,
+  "right": 59.61,
+  "right_half": 8.6
+ },
+ "another paper, four classes": {
+  "value": 64.84,
+  "half": 5.26,
+  "low": 59.58,
+  "high": 70.1,
+  "alloys": 745
+ },
+ "H1 drawn papers": [
+  -2.76,
+  3.69
+ ],
+ "H1 any, A without error": {
+  "value": -1.87,
+  "half": 4.42,
+  "low": -6.29,
+  "high": 2.55,
+  "sampling": 4.11,
+  "reading": 1.62,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 69.94,
+  "another_paper_half": 6.08,
+  "right": 68.07,
+  "right_half": 4.6
+ },
+ "H1 any, B without error": {
+  "value": 2.44,
+  "half": 3.2,
+  "low": -0.76,
+  "high": 5.63,
+  "sampling": 3.15,
+  "reading": 0.55,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 61.39,
+  "another_paper_half": 4.82,
+  "right": 63.82,
+  "right_half": 4.13
+ },
+ "H1 outcome": "open",
+ "H1 before the stricter ways": "held",
+ "lead the model": {
+  "value": 0.76,
+  "half": 3.6,
+  "low": -2.84,
+  "high": 4.37,
+  "sampling": 3.49,
+  "reading": 0.9,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 65.6,
+  "right_half": 4.3
+ },
+ "lead logistic regression": {
+  "value": 0.26,
+  "half": 3.71,
+  "low": -3.44,
+  "high": 3.97,
+  "sampling": 3.59,
+  "reading": 0.91,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 65.1,
+  "right_half": 4.23
+ },
+ "lead support vectors": {
+  "value": 2.01,
+  "half": 3.68,
+  "low": -1.67,
+  "high": 5.69,
+  "sampling": 3.58,
+  "reading": 0.87,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 66.84,
+  "right_half": 4.07
+ },
+ "lead forest": {
+  "value": 0.76,
+  "half": 3.6,
+  "low": -2.84,
+  "high": 4.37,
+  "sampling": 3.49,
+  "reading": 0.9,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 65.6,
+  "right_half": 4.3
+ },
+ "lead boosting": {
+  "value": 3.15,
+  "half": 3.37,
+  "low": -0.22,
+  "high": 6.52,
+  "sampling": 3.27,
+  "reading": 0.84,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 67.99,
+  "right_half": 4.12
+ },
+ "lead neural network": {
+  "value": 1.91,
+  "half": 3.62,
+  "low": -1.71,
+  "high": 5.53,
+  "sampling": 3.51,
+  "reading": 0.87,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 66.75,
+  "right_half": 3.88
+ },
+ "lead nearest alloys": {
+  "value": -1.44,
+  "half": 4.14,
+  "low": -5.58,
+  "high": 2.71,
+  "sampling": 4.03,
+  "reading": 0.95,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 63.4,
+  "right_half": 4.17
+ },
+ "lead refitted rule": {
+  "value": -10.92,
+  "half": 4.98,
+  "low": -15.89,
+  "high": -5.94,
+  "sampling": 4.84,
+  "reading": 1.17,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 53.92,
+  "right_half": 4.62
+ },
+ "lead Omega and size": {
+  "value": -12.37,
+  "half": 5.8,
+  "low": -18.17,
+  "high": -6.57,
+  "sampling": 5.68,
+  "reading": 1.2,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 52.47,
+  "right_half": 5.84
+ },
+ "lead enthalpy and size": {
+  "value": -14.01,
+  "half": 5.72,
+  "low": -19.74,
+  "high": -8.29,
+  "sampling": 5.59,
+  "reading": 1.24,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 50.82,
+  "right_half": 5.55
+ },
+ "lead entropy over size": {
+  "value": -20.2,
+  "half": 6.11,
+  "low": -26.31,
+  "high": -14.09,
+  "sampling": 5.95,
+  "reading": 1.38,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 44.64,
+  "right_half": 4.51
+ },
+ "lead packing": {
+  "value": -13.33,
+  "half": 5.16,
+  "low": -18.49,
+  "high": -8.16,
+  "sampling": 5.01,
+  "reading": 1.22,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 51.51,
+  "right_half": 4.77
+ },
+ "lead first window": {
+  "value": -18.47,
+  "half": 6.16,
+  "low": -24.64,
+  "high": -12.31,
+  "sampling": 6.02,
+  "reading": 1.34,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 46.36,
+  "right_half": 5.25
+ },
+ "lead electrons alone": {
+  "value": -17.89,
+  "half": 6.51,
+  "low": -24.41,
+  "high": -11.38,
+  "sampling": 6.38,
+  "reading": 1.33,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 46.94,
+  "right_half": 6.18
+ },
+ "lead commonest class": {
+  "value": -30.99,
+  "half": 7.41,
+  "low": -38.4,
+  "high": -23.58,
+  "sampling": 7.23,
+  "reading": 1.63,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 64.84,
+  "another_paper_half": 5.26,
+  "right": 33.85,
+  "right_half": 4.84
+ },
+ "lower mark": [
+  "O",
+  33.8
+ ],
+ "highest possible rate": 79.7,
+ "H2": {
+  "value": 1.78,
+  "half": 5.11,
+  "low": -3.33,
+  "high": 6.9,
+  "sampling": 5.01,
+  "reading": 1.02,
+  "alloys": 392,
+  "reports": 2594,
+  "pairs": 137326,
+  "papers": 1349,
+  "another_paper": 71.14,
+  "another_paper_half": 8.57,
+  "right": 72.92,
+  "right_half": 6.54
+ },
+ "H2 outcome": "refuted",
+ "H2 drawn papers": [
+  -2.15,
+  6.22
+ ],
+ "H2 model without the state": {
+  "value": 1.37,
+  "half": 5.48,
+  "low": -4.11,
+  "high": 6.85,
+  "sampling": 5.38,
+  "reading": 1.03,
+  "alloys": 392,
+  "reports": 2594,
+  "pairs": 137326,
+  "papers": 1349,
+  "another_paper": 71.14,
+  "another_paper_half": 8.57,
+  "right": 72.51,
+  "right_half": 6.45
+ },
+ "H3": {
+  "value": 35.72,
+  "half": 11.95,
+  "low": 23.76,
+  "high": 47.67,
+  "sampling": 11.93,
+  "reading": 0.83,
+  "alloys": 248,
+  "reports": 612,
+  "rate_if_confirmed": 78.63,
+  "rate_if_contradicted": 39.48,
+  "share_contradicted": 28.96
+ },
+ "H3 outcome": "held",
+ "H3 all classes together": {
+  "value": 39.14,
+  "half": 12.04,
+  "low": 27.11,
+  "high": 51.18,
+  "sampling": 12.0,
+  "reading": 0.91,
+  "alloys": 248,
+  "reports": 612,
+  "rate_if_confirmed": 78.63,
+  "rate_if_contradicted": 39.48,
+  "share_contradicted": 28.96
+ },
+ "H3 reports that people read, or two readers alike": {
+  "value": 29.82,
+  "half": 9.34,
+  "low": 20.48,
+  "high": 39.15,
+  "sampling": 9.31,
+  "reading": 0.69,
+  "alloys": 396,
+  "reports": 1032,
+  "rate_if_confirmed": 72.93,
+  "rate_if_contradicted": 42.66,
+  "share_contradicted": 29.8
+ },
+ "H3 any report": {
+  "value": 41.09,
+  "half": 6.16,
+  "low": 34.93,
+  "high": 47.26,
+  "sampling": 6.09,
+  "reading": 0.95,
+  "alloys": 745,
+  "reports": 6232,
+  "rate_if_confirmed": 76.17,
+  "rate_if_contradicted": 35.01,
+  "share_contradicted": 39.36
+ },
+ "unconfirmed reports among the fifth with the smallest share, the model": 44.3,
+ "unconfirmed reports among the fifth with the smallest share, nearest alloys": 38.9,
+ "unconfirmed reports among the fifth with the smallest share, forest": 44.3,
+ "unconfirmed reports among the fifth with the smallest share, logistic regression": 39.6,
+ "H4": {
+  "value": 1.31,
+  "half": 6.74,
+  "low": -5.43,
+  "high": 8.04,
+  "sampling": 6.74,
+  "reading": 0.06,
+  "alloys": 278,
+  "same": 66.86,
+  "other": 65.55
+ },
+ "H4 outcome": "open",
+ "Holm": {
+  "H2": {
+   "p": 0.486,
+   "stands": false
+  },
+  "H3": {
+   "p": 2.29e-09,
+   "stands": true
+  },
+  "H4": {
+   "p": 0.698,
+   "stands": false
+  }
+ },
+ "disagree, all repeated alloys, four": {
+  "seen": 44.3,
+  "seen_half": 4.1,
+  "repaired": 35.2,
+  "repaired_half": 5.6,
+  "alloys": 745
+ },
+ "disagree, both read by A, four": {
+  "seen": 30.0,
+  "seen_half": 6.1,
+  "repaired": 16.6,
+  "repaired_half": 8.4,
+  "alloys": 182
+ },
+ "disagree, both read by B, four": {
+  "seen": 47.5,
+  "seen_half": 4.6,
+  "repaired": 39.4,
+  "repaired_half": 6.2,
+  "alloys": 594
+ },
+ "disagree, one read by A, one by B, four": {
+  "seen": 39.5,
+  "seen_half": 4.9,
+  "repaired": 28.9,
+  "repaired_half": 6.7,
+  "alloys": 453
+ },
+ "disagree, both read by people, four": {
+  "seen": 34.1,
+  "seen_half": 11.3,
+  "repaired": 24.3,
+  "repaired_half": 16.3,
+  "alloys": 70
+ },
+ "disagree, both cast, four": {
+  "seen": 39.4,
+  "seen_half": 6.6,
+  "repaired": 28.9,
+  "repaired_half": 8.8,
+  "alloys": 392
+ },
+ "disagree, both annealed or worked, four": {
+  "seen": 37.2,
+  "seen_half": 7.2,
+  "repaired": 26.0,
+  "repaired_half": 9.6,
+  "alloys": 135
+ },
+ "disagree, both powder routes, four": {
+  "seen": 56.5,
+  "seen_half": 8.0,
+  "repaired": 51.0,
+  "repaired_half": 10.4,
+  "alloys": 146
+ },
+ "disagree, two papers, four": {
+  "seen": 46.8,
+  "seen_half": 6.0,
+  "repaired": 38.4,
+  "repaired_half": 7.9,
+  "alloys": 310
+ },
+ "disagree, three to five papers, four": {
+  "seen": 41.3,
+  "seen_half": 4.7,
+  "repaired": 31.3,
+  "repaired_half": 6.5,
+  "alloys": 272
+ },
+ "disagree, six to twenty papers, four": {
+  "seen": 43.9,
+  "seen_half": 6.6,
+  "repaired": 34.7,
+  "repaired_half": 8.8,
+  "alloys": 120
+ },
+ "disagree, more than twenty papers, four": {
+  "seen": 46.5,
+  "seen_half": 8.9,
+  "repaired": 38.1,
+  "repaired_half": 11.6,
+  "alloys": 43
+ },
+ "disagree, equal parts, four": {
+  "seen": 46.5,
+  "seen_half": 6.7,
+  "repaired": 38.0,
+  "repaired_half": 8.8,
+  "alloys": 285
+ },
+ "disagree, other parts, four": {
+  "seen": 43.0,
+  "seen_half": 4.8,
+  "repaired": 33.4,
+  "repaired_half": 6.5,
+  "alloys": 460
+ },
+ "disagree, papers with an author in common, four": {
+  "seen": 30.1,
+  "seen_half": 4.0,
+  "repaired": 16.7,
+  "repaired_half": 5.9,
+  "alloys": 568
+ },
+ "disagree, reports after 2019, four": {
+  "seen": 46.1,
+  "seen_half": 4.3,
+  "repaired": 37.5,
+  "repaired_half": 5.8,
+  "alloys": 625
+ },
+ "disagree, reports up to 2019, four": {
+  "seen": 33.4,
+  "seen_half": 11.1,
+  "repaired": 21.0,
+  "repaired_half": 14.6,
+  "alloys": 98
+ },
+ "disagree, all repeated alloys, lattice": {
+  "seen": 29.1,
+  "seen_half": 4.5,
+  "repaired": 24.7,
+  "repaired_half": 5.1,
+  "alloys": 745
+ },
+ "disagree, both read by A, lattice": {
+  "seen": 14.2,
+  "seen_half": 4.6,
+  "repaired": 8.4,
+  "repaired_half": 5.3,
+  "alloys": 182
+ },
+ "disagree, both read by B, lattice": {
+  "seen": 31.2,
+  "seen_half": 5.1,
+  "repaired": 27.0,
+  "repaired_half": 5.7,
+  "alloys": 594
+ },
+ "disagree, one read by A, one by B, lattice": {
+  "seen": 24.3,
+  "seen_half": 4.8,
+  "repaired": 19.4,
+  "repaired_half": 5.5,
+  "alloys": 453
+ },
+ "disagree, both read by people, lattice": {
+  "seen": 15.0,
+  "seen_half": 9.6,
+  "repaired": 13.5,
+  "repaired_half": 10.4,
+  "alloys": 70
+ },
+ "disagree, both cast, lattice": {
+  "seen": 26.5,
+  "seen_half": 6.5,
+  "repaired": 21.8,
+  "repaired_half": 7.2,
+  "alloys": 392
+ },
+ "disagree, both annealed or worked, lattice": {
+  "seen": 16.3,
+  "seen_half": 6.3,
+  "repaired": 10.7,
+  "repaired_half": 7.1,
+  "alloys": 135
+ },
+ "disagree, both powder routes, lattice": {
+  "seen": 38.7,
+  "seen_half": 9.0,
+  "repaired": 35.3,
+  "repaired_half": 9.9,
+  "alloys": 146
+ },
+ "disagree, two papers, lattice": {
+  "seen": 31.9,
+  "seen_half": 6.2,
+  "repaired": 27.8,
+  "repaired_half": 6.9,
+  "alloys": 310
+ },
+ "disagree, three to five papers, lattice": {
+  "seen": 26.2,
+  "seen_half": 5.1,
+  "repaired": 21.5,
+  "repaired_half": 5.7,
+  "alloys": 272
+ },
+ "disagree, six to twenty papers, lattice": {
+  "seen": 27.6,
+  "seen_half": 6.1,
+  "repaired": 23.1,
+  "repaired_half": 6.8,
+  "alloys": 120
+ },
+ "disagree, more than twenty papers, lattice": {
+  "seen": 30.8,
+  "seen_half": 10.6,
+  "repaired": 26.5,
+  "repaired_half": 11.7,
+  "alloys": 43
+ },
+ "disagree, equal parts, lattice": {
+  "seen": 32.3,
+  "seen_half": 7.5,
+  "repaired": 28.2,
+  "repaired_half": 8.3,
+  "alloys": 285
+ },
+ "disagree, other parts, lattice": {
+  "seen": 27.1,
+  "seen_half": 5.1,
+  "repaired": 22.5,
+  "repaired_half": 5.7,
+  "alloys": 460
+ },
+ "disagree, papers with an author in common, lattice": {
+  "seen": 14.7,
+  "seen_half": 3.3,
+  "repaired": 9.0,
+  "repaired_half": 4.0,
+  "alloys": 568
+ },
+ "disagree, reports after 2019, lattice": {
+  "seen": 31.7,
+  "seen_half": 4.9,
+  "repaired": 27.5,
+  "repaired_half": 5.5,
+  "alloys": 625
+ },
+ "disagree, reports up to 2019, lattice": {
+  "seen": 19.1,
+  "seen_half": 9.8,
+  "repaired": 13.8,
+  "repaired_half": 10.9,
+  "alloys": 98
+ },
+ "disagree, all repeated alloys, further": {
+  "seen": 31.4,
+  "seen_half": 3.2,
+  "repaired": 24.1,
+  "repaired_half": 4.8,
+  "alloys": 745
+ },
+ "disagree, both read by A, further": {
+  "seen": 21.2,
+  "seen_half": 5.7,
+  "repaired": 10.0,
+  "repaired_half": 8.4,
+  "alloys": 182
+ },
+ "disagree, both read by B, further": {
+  "seen": 34.6,
+  "seen_half": 3.6,
+  "repaired": 28.7,
+  "repaired_half": 5.2,
+  "alloys": 594
+ },
+ "disagree, one read by A, one by B, further": {
+  "seen": 26.1,
+  "seen_half": 4.1,
+  "repaired": 16.8,
+  "repaired_half": 6.1,
+  "alloys": 453
+ },
+ "disagree, both read by people, further": {
+  "seen": 23.8,
+  "seen_half": 9.4,
+  "repaired": 13.9,
+  "repaired_half": 15.7,
+  "alloys": 70
+ },
+ "disagree, both cast, further": {
+  "seen": 26.5,
+  "seen_half": 4.8,
+  "repaired": 17.4,
+  "repaired_half": 7.0,
+  "alloys": 392
+ },
+ "disagree, both annealed or worked, further": {
+  "seen": 31.6,
+  "seen_half": 6.7,
+  "repaired": 24.4,
+  "repaired_half": 9.5,
+  "alloys": 135
+ },
+ "disagree, both powder routes, further": {
+  "seen": 40.0,
+  "seen_half": 7.4,
+  "repaired": 36.1,
+  "repaired_half": 10.3,
+  "alloys": 146
+ },
+ "disagree, two papers, further": {
+  "seen": 32.4,
+  "seen_half": 5.2,
+  "repaired": 25.6,
+  "repaired_half": 7.4,
+  "alloys": 310
+ },
+ "disagree, three to five papers, further": {
+  "seen": 31.2,
+  "seen_half": 4.4,
+  "repaired": 23.9,
+  "repaired_half": 6.3,
+  "alloys": 272
+ },
+ "disagree, six to twenty papers, further": {
+  "seen": 29.5,
+  "seen_half": 4.9,
+  "repaired": 21.6,
+  "repaired_half": 7.0,
+  "alloys": 120
+ },
+ "disagree, more than twenty papers, further": {
+  "seen": 29.6,
+  "seen_half": 5.9,
+  "repaired": 21.7,
+  "repaired_half": 8.4,
+  "alloys": 43
+ },
+ "disagree, equal parts, further": {
+  "seen": 36.3,
+  "seen_half": 5.4,
+  "repaired": 31.0,
+  "repaired_half": 7.6,
+  "alloys": 285
+ },
+ "disagree, other parts, further": {
+  "seen": 28.3,
+  "seen_half": 3.8,
+  "repaired": 19.9,
+  "repaired_half": 5.6,
+  "alloys": 460
+ },
+ "disagree, papers with an author in common, further": {
+  "seen": 24.2,
+  "seen_half": 3.4,
+  "repaired": 14.2,
+  "repaired_half": 5.3,
+  "alloys": 568
+ },
+ "disagree, reports after 2019, further": {
+  "seen": 32.7,
+  "seen_half": 3.4,
+  "repaired": 26.0,
+  "repaired_half": 5.0,
+  "alloys": 625
+ },
+ "disagree, reports up to 2019, further": {
+  "seen": 22.9,
+  "seen_half": 8.3,
+  "repaired": 12.4,
+  "repaired_half": 11.8,
+  "alloys": 98
+ },
+ "no lattice family in common": {
+  "seen": 9.1,
+  "repaired": 5.6
+ },
+ "lead lattice": {
+  "value": 4.64,
+  "half": 2.66,
+  "low": 1.98,
+  "high": 7.3,
+  "sampling": 2.6,
+  "reading": 0.55,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 75.31,
+  "another_paper_half": 4.91,
+  "right": 79.95,
+  "right_half": 3.83
+ },
+ "lead lattice, electrons alone": {
+  "value": -14.42,
+  "half": 5.49,
+  "low": -19.92,
+  "high": -8.93,
+  "sampling": 5.44,
+  "reading": 0.78,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 75.31,
+  "another_paper_half": 4.91,
+  "right": 60.89,
+  "right_half": 5.56
+ },
+ "lead further phase yes or no": {
+  "value": -3.26,
+  "half": 3.97,
+  "low": -7.23,
+  "high": 0.71,
+  "sampling": 3.84,
+  "reading": 0.99,
+  "alloys": 745,
+  "reports": 6232,
+  "pairs": 1004292,
+  "papers": 3419,
+  "another_paper": 75.89,
+  "another_paper_half": 4.43,
+  "right": 72.63,
+  "right_half": 4.01
+ },
+ "class F, another paper": [
+  69.3,
+  7.3
+ ],
+ "class B, another paper": [
+  77.4,
+  8.8
+ ],
+ "class D, another paper": [
+  51.2,
+  10.7
+ ],
+ "class O, another paper": [
+  57.3,
+  7.6
+ ],
+ "class F, the model": [
+  58.8,
+  8.8
+ ],
+ "class B, the model": [
+  74.1,
+  9.5
+ ],
+ "class D, the model": [
+  59.7,
+  12.9
+ ],
+ "class O, the model": [
+  67.8,
+  7.1
+ ],
+ "class F, Omega and size": [
+  56.5,
+  9.3
+ ],
+ "class B, Omega and size": [
+  82.9,
+  9.2
+ ],
+ "class D, Omega and size": [
+  65.4,
+  10.6
+ ],
+ "class O, Omega and size": [
+  22.7,
+  7.7
+ ],
+ "class F, nearest alloys": [
+  58.7,
+  8.8
+ ],
+ "class B, nearest alloys": [
+  69.6,
+  11.4
+ ],
+ "class D, nearest alloys": [
+  58.6,
+  12.6
+ ],
+ "class O, nearest alloys": [
+  65.0,
+  7.4
+ ],
+ "all others minus one other": {
+  "value": 4.77,
+  "half": 2.23,
+  "low": 2.55,
+  "high": 7.0,
+  "alloys": 435
+ },
+ "the model minus all others": {
+  "value": -1.23,
+  "half": 4.03,
+  "low": -5.25,
+  "high": 2.8,
+  "alloys": 435
+ },
+ "the model minus one other, same alloys": {
+  "value": -1.59,
+  "half": 3.92,
+  "low": -5.51,
+  "high": 2.33,
+  "alloys": 435
+ },
+ "three or more papers": {
+  "all_others": 66.7,
+  "one_other": 61.9,
+  "one_repaired": 67.1,
+  "prediction": 65.5,
+  "alloys": 435
+ },
+ "right on alloys with one papers, the model": [
+  72.2,
+  2.5,
+  4579
+ ],
+ "right on alloys with one papers, nearest alloys": [
+  66.5,
+  2.5,
+  4579
+ ],
+ "right on alloys with one papers, refitted rule": [
+  56.1,
+  2.5,
+  4579
+ ],
+ "right on alloys with one papers, Omega and size": [
+  54.1,
+  2.7,
+  4579
+ ],
+ "right on alloys with two papers, the model": [
+  69.2,
+  4.1,
+  552
+ ],
+ "right on alloys with two papers, nearest alloys": [
+  64.4,
+  4.3,
+  552
+ ],
+ "right on alloys with two papers, refitted rule": [
+  53.4,
+  4.5,
+  552
+ ],
+ "right on alloys with two papers, Omega and size": [
+  52.4,
+  4.6,
+  552
+ ],
+ "right on alloys with three to five papers, the model": [
+  65.4,
+  4.7,
+  323
+ ],
+ "right on alloys with three to five papers, nearest alloys": [
+  63.3,
+  4.9,
+  323
+ ],
+ "right on alloys with three to five papers, refitted rule": [
+  54.0,
+  5.9,
+  323
+ ],
+ "right on alloys with three to five papers, Omega and size": [
+  52.9,
+  6.3,
+  323
+ ],
+ "right on alloys with six or more papers, the model": [
+  64.3,
+  9.6,
+  167
+ ],
+ "right on alloys with six or more papers, nearest alloys": [
+  65.9,
+  9.0,
+  167
+ ],
+ "right on alloys with six or more papers, refitted rule": [
+  54.8,
+  8.1,
+  167
+ ],
+ "right on alloys with six or more papers, Omega and size": [
+  54.5,
+  12.9,
+  167
+ ],
+ "alloys with several papers": 1042,
+ "of them with more than one class": 575,
+ "reports on alloys with more than one class": 5714,
+ "reports in all": 11480,
+ "model on AlCoCrFeNi": [
+  0.164,
+  0.479,
+  0.254,
+  0.104
+ ],
+ "winner of the inner validation": {
+  "0": "forest",
+  "1": "forest",
+  "2": "forest",
+  "3": "forest",
+  "4": "forest"
+ }
+}

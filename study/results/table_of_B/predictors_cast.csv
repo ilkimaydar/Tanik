@@ -1,0 +1,9 @@
+predictor,right,minus another paper,half width,low,high,alloys
+the model,70.2,2.5,5.7,-3.2,8.2,358
+logistic regression,67.3,-0.4,5.6,-6.0,5.2,358
+support vectors,69.1,1.5,5.3,-3.8,6.7,358
+forest,70.2,2.5,5.7,-3.2,8.2,358
+boosting,70.5,2.8,5.2,-2.4,8.0,358
+neural network,67.2,-0.4,5.5,-5.9,5.1,358
+nearest alloys,64.5,-3.2,5.4,-8.6,2.3,358
+Omega and size,56.9,-10.7,6.9,-17.6,-3.9,358

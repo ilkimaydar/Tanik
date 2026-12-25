@@ -1,0 +1,13 @@
+where,line,alloys,reports,contradicted,contradicted_alloys,supported,supported_alloys,divided,other_reports,rate_contradicted,rate_supported,share_contradicted,gap,low,high
+"test half, raw answers",the model,107,261,45,27,214,86,2,1902,33.720733224,75.945010088,21.938446665,42.577585871,22.678139817,62.477031925
+"test half, raw answers",nearest alloys,107,261,50,31,209,82,2,1902,38.432004438,76.203707576,25.209474702,36.348155114,17.572010888,55.124299339
+"test half, raw answers",all reports on alloys with independent papers,349,2975,,,,,114,,,,,,,
+"test half, published table",the model,78,222,32,19,189,65,1,2043,49.965636623,75.466436782,19.229829999,18.207576835,-4.925264424,41.340418093
+"test half, published table",nearest alloys,78,222,38,23,183,61,1,2043,55.903676563,75.283130448,24.358035127,14.202887374,-6.55941031,34.965185058
+"test half, published table",all reports on alloys with independent papers,311,3221,,,,,167,,,,,,,
+"all alloys, raw answers",the model,248,612,125,86,484,185,3,4089,39.484559929,78.62661772,28.963109203,35.716398284,23.762228519,47.670568049
+"all alloys, raw answers",nearest alloys,248,612,128,87,481,184,3,4089,43.854830003,76.926120664,29.137840386,27.94543547,15.666603245,40.224267694
+"all alloys, raw answers",all reports on alloys with independent papers,745,6232,,,,,205,,,,,,,
+"all alloys, published table",the model,184,509,92,63,415,141,2,4131,44.932272912,76.855955228,27.457546982,24.943367157,12.45948936,37.427244954
+"all alloys, published table",nearest alloys,184,509,97,64,410,140,2,4131,48.31293643,75.886226485,28.272764373,18.461573479,5.881555915,31.041591042
+"all alloys, published table",all reports on alloys with independent papers,669,6434,,,,,286,,,,,,,

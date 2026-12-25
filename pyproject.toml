@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tanik"
+version = "0.1.0"
+description = "what papers name as the phases of an alloy, what similar alloys say, and which reports to check first"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE*", "THIRD_PARTY*"]
+authors = [{name = "Ilkim Aydar"}]
+keywords = ["high-entropy alloys", "phases", "reproducibility", "literature data", "label noise"]
+dependencies = ["numpy>=1.24", "scikit-learn>=1.3"]
+
+[project.optional-dependencies]
+dev = ["matplotlib>=3.7", "pytest>=7", "hypothesis>=6", "scipy>=1.10"]
+
+[project.urls]
+Homepage = "https://github.com/ilkimaydar/Tanik"
+Repository = "https://github.com/ilkimaydar/Tanik"
+Demo = "https://huggingface.co/spaces/ilkimaydar/Tanik-demo"
+
+[tool.setuptools]
+packages = ["tanik"]
+
+[tool.setuptools.package-data]
+"tanik" = ["alloys.csv", "elements.json", "bands.json", "LICENSE_matminer.txt"]
