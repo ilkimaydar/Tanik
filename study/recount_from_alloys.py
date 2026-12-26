@@ -1,8 +1,9 @@
-"""The four tests, all predictors, both stricter ways and the look in time once more, from the stored rows: one line for each number, PASS or FAIL. Some seconds.
-A row is an alloy, given by a running number (results/rows, written by added_later/make_rows.py and make_later_rows.py). No composition and no paper stands there: with them a row would say which report a
+"""The four tests, all predictors, both stricter ways, the look in time and the last counts once more, from the stored rows: one line for each number, PASS or FAIL. Some seconds.
+A row is an alloy, given by a running number (results/rows, written by added_later/make_rows.py and make_last_rows.py; the rows of the look in time are the sums inside added_later/later_papers.py). No composition and no paper stands there: with them a row would say which report a
 model contradicts, and that is no evidence against a paper. `sides.csv` holds for each alloy how often another paper names the class of a report, and the mean class shares of
 these reports after the repair of misreadings; a predictor is right in the share of the class that it names. `judged.csv` holds the reports that two collections took down alike, summed for each alloy and class.
 `later_judged.csv` holds the same for the look in time. `bonds.csv` and `later_bonds.csv` list pairs of alloys that one paper reports together: their values are not independent, so the standard errors count them jointly.
+`parts.csv` holds how often another paper agrees on whether there is a further phase, and on the lattice alone; `third_judged.csv` and `third_bonds.csv` the reports that a third paper can judge if a second one takes the place of the model.
 Every value stands there three times: with the measured shares of right readings, and with the two rates behind them moved by one standard error. This program shares no code with second_paper/.
 Usage: python recount_from_alloys.py [--quiet]"""
 import collections
@@ -113,13 +114,18 @@ def confirmed(run, bonds, named, within=True):
     return gap([(a, c, float(w), [float(x) for x in h], say[a] == c) for r, a, c, w, *h in rows("judged") if r == run], bonds[run, "H3"], within)[0]
 
 
-def later():
-    """the look in time: a report is judged by papers of later years alone, and the source has learned from the papers up to its year, or from all"""
-    J, bonds, out, kept = collections.defaultdict(list), collections.defaultdict(list), {}, {}
+def later_rows():
+    J, bonds = collections.defaultdict(list), collections.defaultdict(list)
     for where, line, a, c, side, w, *h in rows("later_judged"):
         J[where, line].append((a, c, float(w), [float(x) for x in h], side == "1"))
     for where, line, a, b in rows("later_bonds"):
         bonds[where, line].append((a, b))
+    return J, bonds
+
+
+def later():
+    """the look in time: a report is judged by papers of later years alone, and the source has learned from the papers up to its year, or from all"""
+    (J, bonds), out, kept = later_rows(), {}, {}
     for (where, line), v in J.items():
         e, three, influence = gap(v, bonds[where, line])
         kept[where, line] = three, influence
@@ -128,6 +134,102 @@ def later():
         (t1, i1), (t2, i2) = kept[where, "E later papers, the model up to the year"], kept[where, "C later papers, vote up to the year"]
         e = estimate([x - y for x, y in zip(t1, t2)], error({a: i1[a] - i2[a] for a in i1}, bonds[where, "E later papers, the model up to the year"]))
         out.update({f"later: {where}: model minus vote: {k}": e[k] for k in ("low", "high")} | {f"later: {where}: model minus vote: difference": e["value"]})
+    return out
+
+
+def both_forms():
+    """the gap of the model on the alloys that both forms of collection B judge, and on the alloys that one form judges alone"""
+    (J, bonds), out = later_rows(), {}
+    for half in ("test half", "all alloys"):
+        on = {form: {x[0] for x in J[f"{half}, {form}", "the model"]} for form in ("raw answers", "published table")}
+        for form, other in (("raw answers", "published table"), ("published table", "raw answers")):
+            for part, keep in (("all alloys of the form", on[form]), ("alloys judged in both forms", on[form] & on[other]), ("alloys judged in this form only", on[form] - on[other])):
+                v = [x for x in J[f"{half}, {form}", "the model"] if x[0] in keep]
+                yes, no = (sum(x[2] for x in v if x[4] == y) for y in (True, False))
+                e = {"alloys": len(keep), "rate_supported": 100 * sum(x[3][0] for x in v if x[4]) / yes, "share_contradicted": 100 * no / (yes + no)}
+                if no:                                                        # without a contradicted report there is no gap
+                    g = gap(v, bonds[f"{half}, {form}", "the model"])[0]
+                    e.update(gap=g["value"], low=g["low"], high=g["high"], rate_contradicted=g["rate_if_contradicted"])
+                out.update({f"both forms: {half}, {form}: {part}: {k}": x for k, x in e.items()})
+    return out
+
+
+def parts_of_a_class(bonds, named):
+    """is there a further phase, and which lattice: right answers of a source minus agreement with another paper. Misreadings are taken out with the four classes of the tests, a chance of one quarter each; then the first
+    three are added up against the last one. For the lattice the means stand here for three ways to take misreadings out; the first treats fcc, bcc, both and neither as four classes of their own."""
+    say, sides, by, out = {r["alloy"]: r for r in named}, {}, collections.defaultdict(list), {}
+    for run, test, alloy, _, *v in rows("sides"):
+        sides[run, test, alloy] = [float(x) for x in v[3:]]
+    for run, test, alloy, *v in rows("parts"):
+        by[run, test].append((alloy, [float(x) for x in v]))
+    beside = {"H1 any": "another paper", "H1 well read": "a reliably read paper", "H1 read by people": "a paper read by people"}
+    ways = ("1/4 each, h of its own", "1/4 each, h of the main line", "chance reading of the four classes, h of the main line")
+    for (run, test), R in by.items():
+        where = {"second": "test half, raw answers", "all": "all alloys, raw answers"}[run]
+        for who, column in (("the model", "the model"), ("nearest alloys", "nearest alloys"), ("best published rule", "Omega and size"), ("always none", None)):
+            right = []
+            for m in range(3):
+                z = {a: sides[run, test, a][4 * m:4 * m + 4] for a, _ in R}
+                right.append({a: x[3] if column and say[a][column] == "O" else x[0] + x[1] + x[2] for a, x in z.items()})
+            diff = [{a: right[m][a] - v[m] for a, v in R} for m in range(3)]
+            middle = [mean(d.values()) for d in diff]
+            e = estimate(middle, error({a: (x - middle[0]) / len(R) for a, x in diff[0].items()}, bonds[run, test]))
+            e = {"alloys": len(R), "right": 100 * mean(right[0].values()), "other_paper": 100 * mean([v[0] for _, v in R]), "lead": e["value"], "low": e["low"], "high": e["high"]}
+            out.update({f"further phase: {where}: {who}: {beside[test]}: {k}": x for k, x in e.items()})
+        for k, way in enumerate(ways):
+            other, model = 100 * mean([v[3 + k] for _, v in R]), 100 * mean([v[6 + k] for _, v in R])
+            out.update({f"lattice: {where}: {way}: {beside[test]}: {q}": x for q, x in (("alloys", len(R)), ("right", model), ("other_paper", other), ("lead", model - other))})
+    return out
+
+
+def third_paper(named):
+    """a second paper in the place of the model, a third one as the judge. A second paper supports a class with its share after the repair of misreadings and contradicts it with the rest; the model and the others name one class"""
+    say, by, bonds, out = {r["alloy"]: r for r in named}, collections.defaultdict(list), collections.defaultdict(list), {}
+    for where, a, c, *v in rows("third_judged"):
+        by[where].append((a, c, [float(x) for x in v]))
+    for where, a, b in rows("third_bonds"):
+        bonds[where].append((a, b))
+
+    def split(R, who, m):
+        """alloy, class, then for both sides the weight and what a third paper confirms"""
+        for a, c, v in R:
+            w, third = v[0], v[1 + m]
+            if who == "another paper":
+                yes, both = v[4 + m], v[7 + m]
+            elif who == "another paper as recorded":
+                yes, both = v[10], v[11 + m]
+            else:
+                named_so = say[a][{"best published rule": "Omega and size"}.get(who, who)] == c
+                yes, both = w * named_so, third * named_so
+            yield a, c, {True: (yes, both), False: (w - yes, third - both)}
+
+    for where, R in by.items():
+        kept, alloys = {}, {a for a, _, _ in R}
+        for who in ("another paper", "the model", "nearest alloys", "best published rule", "another paper as recorded"):
+            three = []
+            for m in range(3):
+                S, H = collections.Counter(), collections.Counter()
+                for _, c, x in split(R, who, m):
+                    for side, (w, h) in x.items():
+                        S[c, side] += w
+                        H[c, side] += h
+                least = {c: min(S[c, True], S[c, False]) for c in CLASSES}
+                least = {c: x / sum(y for y in least.values() if y > 0) for c, x in least.items() if x > 0}
+                rate = {(c, side): H[c, side] / S[c, side] for c in least for side in (True, False)}
+                three.append(sum(x * (rate[c, True] - rate[c, False]) for c, x in least.items()))
+                if m == 0:
+                    influence = dict.fromkeys(alloys, 0.0)
+                    for a, c, x in split(R, who, 0):
+                        if c in least:
+                            influence[a] += least[c] * sum((1 if side else -1) * (h - rate[c, side] * w) / S[c, side] for side, (w, h) in x.items())
+                    total = {side: (sum(S[c, side] for c in CLASSES), sum(H[c, side] for c in CLASSES)) for side in (True, False)}
+            e, kept[who] = estimate(three, error(influence, bonds[where])), (three, influence)
+            e = {"alloys": len(alloys), "gap": e["value"], "low": e["low"], "high": e["high"], "rate_contradicted": 100 * total[False][1] / total[False][0], "rate_supported": 100 * total[True][1] / total[True][0], "share_contradicted": 100 * total[False][0] / (total[True][0] + total[False][0])}
+            out.update({f"third paper: {where}: {who}: {k}": x for k, x in e.items()})
+        for who in ("another paper", "another paper as recorded"):
+            (t1, i1), (t2, i2) = kept["the model"], kept[who]
+            e = estimate([x - y for x, y in zip(t1, t2)], error({a: i1[a] - i2[a] for a in alloys}, bonds[where]))
+            out.update({f"third paper: {where}: the model minus {who}: {k}": x for k, x in (("alloys", len(alloys)), ("gap", e["value"]), ("low", e["low"]), ("high", e["high"]))})
     return out
 
 
@@ -170,6 +272,9 @@ def count():
             for q, x in v.items() if isinstance(v, dict) else [("", v)]:
                 got[f"{run}: {k}{': ' + q if q else ''}"] = x
     got.update(later())
+    got.update(both_forms())
+    got.update(parts_of_a_class(bonds, named))
+    got.update(third_paper(named))
     with open(os.path.join(HERE, "results", "rows", "judged.csv"), encoding="utf-8", newline="") as f:      # reports in the order of their share, by fifths
         share = {(r["alloy"], c): float(r["share " + c]) for r in named for c in CLASSES}
         J = sorted((share[r["alloy"], r["class"]], float(r["weight"]), float(r["confirmed"])) for r in csv.DictReader(f) if r["run"] == "all")

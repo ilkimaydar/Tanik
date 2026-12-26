@@ -1,0 +1,71 @@
+test half: further phase, the model beside another paper                                                 right=72.39 other_paper=71.54 lead=0.85 low=-4.40 high=6.11 PASS
+test half: further phase, the model beside a reliably read paper                                         right=75.90 other_paper=78.26 lead=-2.37 low=-8.51 high=3.78 PASS
+test half: further phase, the model beside a paper read by people                                        right=69.70 other_paper=68.38 lead=1.31 low=-5.44 high=8.06 PASS
+test half: further phase, nearest alloys beside another paper                                            right=70.08 other_paper=71.54 lead=-1.46 low=-7.12 high=4.21 PASS
+test half: further phase, nearest alloys beside a reliably read paper                                    right=71.87 other_paper=78.26 lead=-6.39 low=-12.87 high=0.09 PASS
+test half: further phase, nearest alloys beside a paper read by people                                   right=67.67 other_paper=68.38 lead=-0.71 low=-9.81 high=8.38 PASS
+test half: further phase, best published rule beside another paper                                       right=65.45 other_paper=71.54 lead=-6.09 low=-12.45 high=0.27 PASS
+test half: further phase, best published rule beside a reliably read paper                               right=71.01 other_paper=78.26 lead=-7.26 low=-14.45 high=-0.07 PASS
+test half: further phase, best published rule beside a paper read by people                              right=73.57 other_paper=68.38 lead=5.18 low=-4.08 high=14.45 PASS
+test half: further phase, always none beside another paper                                               right=63.44 other_paper=71.54 lead=-8.10 low=-15.47 high=-0.72 PASS
+test half: further phase, always none beside a reliably read paper                                       right=68.35 other_paper=78.26 lead=-9.92 low=-17.69 high=-2.15 PASS
+test half: further phase, always none beside a paper read by people                                      right=70.01 other_paper=68.38 lead=1.63 low=-8.21 high=11.47 PASS
+test half, raw answers: all alloys of the form                                                           gap=42.58 low=22.68 high=62.48 PASS
+test half, raw answers: alloys judged in both forms                                                      gap=25.00 low=3.09 high=46.92 PASS
+test half, raw answers: alloys judged in this form only                                                  gap=68.08 low=37.69 high=98.47 PASS
+test half, raw answers, judged by a third paper: another paper                                           gap=18.97 low=-3.04 high=40.98 PASS
+test half, raw answers, judged by a third paper: the model                                               gap=13.50 low=-9.63 high=36.64 PASS
+test half, raw answers, judged by a third paper: nearest alloys                                          gap=15.73 low=-2.69 high=34.15 PASS
+test half, raw answers, judged by a third paper: best published rule                                     gap=9.06 low=-28.24 high=46.36 PASS
+test half, raw answers, judged by a third paper: another paper as recorded                               gap=14.55 low=-2.97 high=32.06 PASS
+test half, raw answers: the model minus another paper                                                    gap=-5.47 low=-37.27 high=26.33 PASS
+test half, raw answers: the model minus another paper as recorded                                        gap=-1.04 low=-29.86 high=27.78 PASS
+test half, published table: all alloys of the form                                                       gap=18.21 low=-4.93 high=41.34 PASS
+test half, published table: alloys judged in both forms                                                  gap=19.17 low=-3.78 high=42.12 PASS
+test half, published table: alloys judged in this form only                                              PASS
+test half, published table, judged by a third paper: another paper                                       gap=1.51 low=-19.75 high=22.77 PASS
+test half, published table, judged by a third paper: the model                                           gap=-5.31 low=-28.56 high=17.93 PASS
+test half, published table, judged by a third paper: nearest alloys                                      gap=-6.19 low=-25.92 high=13.53 PASS
+test half, published table, judged by a third paper: best published rule                                 gap=37.82 low=23.72 high=51.92 PASS
+test half, published table, judged by a third paper: another paper as recorded                           gap=1.14 low=-14.94 high=17.21 PASS
+test half, published table: the model minus another paper                                                gap=-6.82 low=-41.96 high=28.31 PASS
+test half, published table: the model minus another paper as recorded                                    gap=-6.45 low=-37.71 high=24.81 PASS
+all alloys: further phase, the model beside another paper                                                right=71.23 other_paper=71.67 lead=-0.43 low=-3.89 high=3.02 PASS
+all alloys: further phase, the model beside a reliably read paper                                        right=74.07 other_paper=77.28 lead=-3.22 low=-7.56 high=1.13 PASS
+all alloys: further phase, the model beside a paper read by people                                       right=66.48 other_paper=71.51 lead=-5.03 low=-10.32 high=0.26 PASS
+all alloys: further phase, nearest alloys beside another paper                                           right=69.85 other_paper=71.67 lead=-1.82 low=-5.49 high=1.85 PASS
+all alloys: further phase, nearest alloys beside a reliably read paper                                   right=72.83 other_paper=77.28 lead=-4.45 low=-9.18 high=0.27 PASS
+all alloys: further phase, nearest alloys beside a paper read by people                                  right=69.29 other_paper=71.51 lead=-2.21 low=-8.04 high=3.61 PASS
+all alloys: further phase, best published rule beside another paper                                      right=68.34 other_paper=71.67 lead=-3.32 low=-8.09 high=1.44 PASS
+all alloys: further phase, best published rule beside a reliably read paper                              right=75.28 other_paper=77.28 lead=-2.00 low=-7.80 high=3.80 PASS
+all alloys: further phase, best published rule beside a paper read by people                             right=76.64 other_paper=71.51 lead=5.13 low=-1.06 high=11.33 PASS
+all alloys: further phase, always none beside another paper                                              right=66.15 other_paper=71.67 lead=-5.51 low=-11.16 high=0.13 PASS
+all alloys: further phase, always none beside a reliably read paper                                      right=73.50 other_paper=77.28 lead=-3.78 low=-10.24 high=2.67 PASS
+all alloys: further phase, always none beside a paper read by people                                     right=75.49 other_paper=71.51 lead=3.98 low=-3.08 high=11.05 PASS
+all alloys, raw answers: all alloys of the form                                                          gap=35.72 low=23.76 high=47.67 PASS
+all alloys, raw answers: alloys judged in both forms                                                     gap=32.14 low=18.64 high=45.64 PASS
+all alloys, raw answers: alloys judged in this form only                                                 gap=34.38 low=11.88 high=56.88 PASS
+all alloys, raw answers, judged by a third paper: another paper                                          gap=19.54 low=6.33 high=32.75 PASS
+all alloys, raw answers, judged by a third paper: the model                                              gap=16.32 low=3.00 high=29.64 PASS
+all alloys, raw answers, judged by a third paper: nearest alloys                                         gap=21.37 low=8.32 high=34.41 PASS
+all alloys, raw answers, judged by a third paper: best published rule                                    gap=10.66 low=-3.66 high=24.97 PASS
+all alloys, raw answers, judged by a third paper: another paper as recorded                              gap=16.33 low=5.78 high=26.88 PASS
+all alloys, raw answers: the model minus another paper                                                   gap=-3.22 low=-21.22 high=14.77 PASS
+all alloys, raw answers: the model minus another paper as recorded                                       gap=-0.01 low=-16.13 high=16.11 PASS
+all alloys, published table: all alloys of the form                                                      gap=24.94 low=12.46 high=37.43 PASS
+all alloys, published table: alloys judged in both forms                                                 gap=27.96 low=15.49 high=40.43 PASS
+all alloys, published table: alloys judged in this form only                                             gap=-28.50 low=-48.82 high=-8.18 PASS
+all alloys, published table, judged by a third paper: another paper                                      gap=13.33 low=0.30 high=26.36 PASS
+all alloys, published table, judged by a third paper: the model                                          gap=12.15 low=0.69 high=23.60 PASS
+all alloys, published table, judged by a third paper: nearest alloys                                     gap=9.65 low=-1.57 high=20.86 PASS
+all alloys, published table, judged by a third paper: best published rule                                gap=22.76 low=11.49 high=34.04 PASS
+all alloys, published table, judged by a third paper: another paper as recorded                          gap=10.91 low=0.38 high=21.43 PASS
+all alloys, published table: the model minus another paper                                               gap=-1.18 low=-19.29 high=16.92 PASS
+all alloys, published table: the model minus another paper as recorded                                   gap=1.24 low=-14.96 high=17.44 PASS
+alloys: all alloys                                                                                       PASS
+alloys: with several papers of Liu or Chizhevskiy that are no reviews                                    PASS
+alloys: with one such paper that names one class                                                         PASS
+alloys: with one such paper whose samples have different classes                                         PASS
+alloys: in reviews of Liu or Chizhevskiy only                                                            PASS
+alloys: in Machaka or Borg only                                                                          PASS
+70 PASS, 0 FAIL, largest difference 5e-10

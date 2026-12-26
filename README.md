@@ -12,7 +12,7 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 [![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Tanik-demo)
 <!-- end -->
 
-**Tanik** (from Turkish *tanık*, witness) is for people who choose alloys to cast, or who train models on tables of reported phases. Such tables contradict themselves: for AlCoCrFeNi alone, 260 papers name everything from only fcc to a further phase. Usually these alloys are thrown out before a model is trained. We kept them and asked what they can tell. If a model that knows only the composition, and has never seen the alloy, contradicts a report, other papers confirm this report in 34 of 100 cases; if it supports the report, in 76.
+**Tanik** (from Turkish *tanık*, witness) is for people who choose alloys to cast, or who train models on tables of reported phases. Such tables contradict themselves: for AlCoCrFeNi alone, 260 papers name everything from only fcc to a further phase. Usually these alloys are thrown out before a model is trained. We kept them and asked what they can tell. If a model that knows only the composition, and has never seen the alloy, contradicts a report, another paper confirms this report in 34 of 100 cases; if it supports the report, in 76. Earlier papers count here, too.
 
 <p align="center"><img src="results_tanik/figures/papers.png" width="760" alt="Left: phases that 260 papers name for the alloy AlCoCrFeNi, of 100: 14 only fcc, 33 only bcc, 29 fcc and bcc, 24 a further phase. Right: reports in five groups by the share that the model gives to their phases. Another paper confirms 27, 56, 77, 83 and 93 of 100."></p>
 
@@ -87,7 +87,16 @@ Four public collections of reports on alloys of three or more elements: 6,145 al
 | all alloys | 39 | 79 | 36 [24, 48] |
 | the same with another form of one collection | 45 | 77 | 25 [12, 37] |
 
-One collection exists as raw answers of a language model, which we took, and as a table that its makers derived from them ("another form"). With the table the gap is smaller, and on the half that decides zero is not excluded.
+One collection exists as raw answers of a language model, which we took, and as a table that its makers derived from them ("another form"). With the table the gap is smaller, and on the half that decides zero is not excluded. On the 74 alloys of this half for which both forms have a report to judge, the two lie closer together, at 25 [3, 47] and 19 [-4, 42] (looked at afterwards).
+
+**How large is such a gap?** We looked at this afterwards, too. A second paper takes the place of the model, and a third one judges. This needs three papers without a common author, so only 490 reports on 140 alloys can be used:
+
+| all alloys, reports that a third paper can judge | contradicted: confirmed | supported: confirmed | gap, 95 percent interval |
+|---|---|---|---|
+| another paper as the source | 48 of 100 | 75 of 100 | 20 [6, 33] |
+| the model, on the same reports | 49 | 72 | 16 [3, 30] |
+
+The model minus the paper is -3 [-21, 15]: a second paper shows no clearly larger gap. Both gaps are smaller than those above. On alloys with many papers the gap is smaller anyway, and here every alloy has at least three.
 
 **Would it have worked in advance?** We looked at this afterwards. If the model learns from papers up to the year of the report and only later papers judge, the gap is 25 [2, 49] on the half that decides and 26 [13, 39] on all alloys; with the other form 9 [-12, 30] and 20 [5, 34].
 
@@ -98,6 +107,8 @@ One collection exists as raw answers of a language model, which we took, and as 
 | 68.0 | 66.8 | 66.7 | 65.6 | 64.8 | 63.4 | 52.5 |
 
 Our main test asked whether the forest stays at most five points behind another paper. **It stayed open:** the forest was 2.3 points better than any other paper [-3.2, 7.8], but 5.4 points worse than a paper that had been read with more care [-12.1, 1.3]. All tables: [`results_tanik/tables/tables.md`](results_tanik/tables/tables.md).
+
+**Is there a further phase, yes or no?** This narrower question was looked at afterwards, on all alloys. Whoever always says no is right in 66 of 100 cases, the best published rule in 68, the model in 71, another paper in 72. Beside another paper the model stands level (0 [-4, 3] points), beside one that had been read with more care 3 points lower (-3 [-8, 1]), and zero lies inside both intervals. For the lattice alone it is 5 points ahead of another paper [2, 7] and 1 point behind the more careful one [-4, 2]. Both results depend on how misreadings are taken out, so we do not conclude who knows these parts better. Some of the stored files still hold an older counting of the first question; [`study/results/OLDER_COUNTING.md`](study/results/OLDER_COUNTING.md) names them.
 
 **The model of this package** is the same forest. The experiments also hid every paper on the alloy; the package holds counts and no papers, so it cannot. On our 745 alloys it names the class of the experiments in 88 of 100 cases, and of its five groups of reports 26, 60, 79, 81 and 90 of 100 were confirmed. These are the numbers that `ask` prints.
 
@@ -112,7 +123,7 @@ Our main test asked whether the forest stays at most five points behind another 
 
 ## Notebooks for Google Colab
 
-[`Tanik_Quickstart.ipynb`](Tanik_Quickstart.ipynb) asks about a few well-known alloys and sorts a small list, in two minutes. [`Tanik_Benchmarks.ipynb`](Tanik_Benchmarks.ipynb) counts 970 numbers of our experiments again from the stored rows, one line each, PASS or FAIL; with `MODE = "FULL"` it downloads the collections and repeats the chain from the raw files (about an hour on two processors). No sign-in to any service is needed.
+[`Tanik_Quickstart.ipynb`](Tanik_Quickstart.ipynb) asks about a few well-known alloys and sorts a small list, in two minutes. [`Tanik_Benchmarks.ipynb`](Tanik_Benchmarks.ipynb) counts 1,438 numbers of our experiments again from the stored rows, one line each, PASS or FAIL; with `MODE = "FULL"` it downloads the collections and repeats the chain from the raw files (about an hour on two processors). No sign-in to any service is needed.
 
 ## Repeating the experiments
 

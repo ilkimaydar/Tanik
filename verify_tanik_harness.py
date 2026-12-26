@@ -49,7 +49,7 @@ def main():
         r = run("tables_from_results.py", d, cwd=study)
         here = sorted(f for f in os.listdir(d) if f.endswith(".csv"))
         off = [f for f in here if not filecmp.cmp(os.path.join(d, f), os.path.join(ROOT, "results_tanik", "tables", f), shallow=False)]
-        check("tables made again from the stored results equal the stored ones", r.returncode == 0 and len(here) == 16 and not off, f"{len(here)} tables {off or ''}{r.stderr[-500:]}")
+        check("tables made again from the stored results equal the stored ones", r.returncode == 0 and len(here) == 21 and not off, f"{len(here)} tables {off or ''}{r.stderr[-500:]}")
         r = run("export_tanik_tables.py", "--out", d)
         check("printed tables equal the stored ones", r.returncode == 0 and text("results_tanik", "tables", "tables.md") == open(os.path.join(d, "tables.md"), encoding="utf-8").read(), last(r))
         r = run("plot_tanik_figures.py", "--out", d)

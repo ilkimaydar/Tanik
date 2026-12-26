@@ -1,0 +1,43 @@
+where,question,source,beside,alloys,right,other_paper,lead,low,high
+"test half, raw answers",further phase,the model,another paper,349,72.392083656,71.540553296,0.851530359,-4.404206313,6.107267032
+"test half, raw answers",further phase,the model,a reliably read paper,245,75.898470952,78.264244171,-2.365773219,-8.513706444,3.782160007
+"test half, raw answers",further phase,the model,a paper read by people,130,69.696205934,68.383676279,1.312529655,-5.43590113,8.06096044
+"test half, raw answers",further phase,nearest alloys,another paper,349,70.084513292,71.540553296,-1.456040004,-7.121124376,4.209044367
+"test half, raw answers",further phase,nearest alloys,a reliably read paper,245,71.870967109,78.264244171,-6.393277062,-12.873120784,0.08656666
+"test half, raw answers",further phase,nearest alloys,a paper read by people,130,67.66913862,68.383676279,-0.714537659,-9.807877537,8.378802219
+"test half, raw answers",further phase,best published rule,another paper,349,65.449465017,71.540553296,-6.091088279,-12.453845321,0.271668763
+"test half, raw answers",further phase,best published rule,a reliably read paper,245,71.005031951,78.264244171,-7.25921222,-14.44662402,-0.071800419
+"test half, raw answers",further phase,best published rule,a paper read by people,130,73.568625069,68.383676279,5.184948789,-4.080284328,14.450181907
+"test half, raw answers",further phase,always none,another paper,349,63.441367996,71.540553296,-8.0991853,-15.473948706,-0.724421893
+"test half, raw answers",further phase,always none,a reliably read paper,245,68.346363915,78.264244171,-9.917880256,-17.689741595,-2.146018917
+"test half, raw answers",further phase,always none,a paper read by people,130,70.012114119,68.383676279,1.62843784,-8.212605317,11.469480997
+"test half, raw answers","lattice, 1/4 each, h of its own",the model,another paper,349,78.697491208,71.871967601,6.825523608,,
+"test half, raw answers","lattice, 1/4 each, h of its own",the model,a reliably read paper,245,78.213905704,77.95228341,0.261622294,,
+"test half, raw answers","lattice, 1/4 each, h of its own",the model,a paper read by people,130,76.463168612,74.093227539,2.369941072,,
+"test half, raw answers","lattice, 1/4 each, h of the main line",the model,another paper,349,84.552275779,82.6503461,1.901929679,,
+"test half, raw answers","lattice, 1/4 each, h of the main line",the model,a reliably read paper,245,84.015963623,89.430235277,-5.414271654,,
+"test half, raw answers","lattice, 1/4 each, h of the main line",the model,a paper read by people,130,82.074338869,81.924498559,0.14984031,,
+"test half, raw answers","lattice, chance reading of the four classes, h of the main line",the model,another paper,349,83.179695443,79.936625664,3.243069779,,
+"test half, raw answers","lattice, chance reading of the four classes, h of the main line",the model,a reliably read paper,245,82.642944166,86.72842613,-4.085481964,,
+"test half, raw answers","lattice, chance reading of the four classes, h of the main line",the model,a paper read by people,130,80.87444917,80.255319502,0.619129667,,
+"all alloys, raw answers",further phase,the model,another paper,745,71.234694657,71.668923559,-0.434228902,-3.890758146,3.022300342
+"all alloys, raw answers",further phase,the model,a reliably read paper,530,74.065099726,77.282291865,-3.217192138,-7.564819598,1.130435322
+"all alloys, raw answers",further phase,the model,a paper read by people,276,66.477159176,71.50741246,-5.030253284,-10.316671815,0.256165247
+"all alloys, raw answers",further phase,nearest alloys,another paper,745,69.853692725,71.668923559,-1.815230834,-5.485095371,1.854633704
+"all alloys, raw answers",further phase,nearest alloys,a reliably read paper,530,72.830139445,77.282291865,-4.45215242,-9.1755843,0.271279461
+"all alloys, raw answers",further phase,nearest alloys,a paper read by people,276,69.292899823,71.50741246,-2.214512636,-8.04286302,3.613837748
+"all alloys, raw answers",further phase,best published rule,another paper,745,68.344785578,71.668923559,-3.324137981,-8.090602817,1.442326855
+"all alloys, raw answers",further phase,best published rule,a reliably read paper,530,75.284551821,77.282291865,-1.997740044,-7.797994366,3.802514279
+"all alloys, raw answers",further phase,best published rule,a paper read by people,276,76.641235335,71.50741246,5.133822875,-1.064866287,11.332512037
+"all alloys, raw answers",further phase,always none,another paper,745,66.154291554,71.668923559,-5.514632005,-11.156152298,0.126888289
+"all alloys, raw answers",further phase,always none,a reliably read paper,530,73.499000324,77.282291865,-3.783291541,-10.241323982,2.674740901
+"all alloys, raw answers",further phase,always none,a paper read by people,276,75.490511819,71.50741246,3.983099359,-3.081553394,11.047752112
+"all alloys, raw answers","lattice, 1/4 each, h of its own",the model,another paper,745,79.949047979,75.312033115,4.637014864,,
+"all alloys, raw answers","lattice, 1/4 each, h of its own",the model,a reliably read paper,530,80.549497332,81.459540963,-0.910043631,,
+"all alloys, raw answers","lattice, 1/4 each, h of its own",the model,a paper read by people,276,77.640975639,78.321676216,-0.680700577,,
+"all alloys, raw answers","lattice, 1/4 each, h of the main line",the model,another paper,745,84.801351921,84.59001942,0.211332501,,
+"all alloys, raw answers","lattice, 1/4 each, h of the main line",the model,a reliably read paper,530,85.454824263,92.003240795,-6.548416532,,
+"all alloys, raw answers","lattice, 1/4 each, h of the main line",the model,a paper read by people,276,82.289464067,88.855645512,-6.566181445,,
+"all alloys, raw answers","lattice, chance reading of the four classes, h of the main line",the model,another paper,745,83.670568839,82.351404026,1.319164814,,
+"all alloys, raw answers","lattice, chance reading of the four classes, h of the main line",the model,a reliably read paper,530,84.315441966,89.668542526,-5.35310056,,
+"all alloys, raw answers","lattice, chance reading of the four classes, h of the main line",the model,a paper read by people,276,81.205072275,86.73295744,-5.527885165,,

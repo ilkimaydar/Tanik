@@ -40,6 +40,12 @@
    "minutes": 9,
    "what": "the look in time: the vote and the forest from papers up to each year, judged by later papers (on one processor, scikit-learn 1.9.1)",
    "command": "python added_later/later_papers.py data; python added_later/forest_by_year.py data && python added_later/later_papers.py data && python added_later/gap_difference.py"
+  },
+  {
+   "name": "last counts",
+   "minutes": 5,
+   "what": "a further phase, yes or no, and the lattice; the alloys that both forms of one collection judge; a second paper in the place of the model; then all of it by a second program (on one processor)",
+   "command": "python added_later/last_counts.py && python added_later/recount_last.py . results/later"
   }
  ]
 }

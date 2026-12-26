@@ -5110,5 +5110,2813 @@
 "value": 22.768225,
 "file": "results/later/forest_minus_vote.csv",
 "within": 1e-05
+},
+{
+"key": "both forms: test half, raw answers: all alloys of the form: alloys",
+"value": 107,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: all alloys of the form: gap",
+"value": 42.577586,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: all alloys of the form: low",
+"value": 22.67814,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: all alloys of the form: high",
+"value": 62.477032,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: all alloys of the form: rate_contradicted",
+"value": 33.720733,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: all alloys of the form: rate_supported",
+"value": 75.94501,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: all alloys of the form: share_contradicted",
+"value": 21.938447,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in both forms: alloys",
+"value": 74,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in both forms: gap",
+"value": 25.00495,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in both forms: low",
+"value": 3.086573,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in both forms: high",
+"value": 46.923326,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in both forms: rate_contradicted",
+"value": 46.441859,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in both forms: rate_supported",
+"value": 78.011919,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in both forms: share_contradicted",
+"value": 20.235322,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in this form only: alloys",
+"value": 33,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in this form only: gap",
+"value": 68.08146,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in this form only: low",
+"value": 37.694749,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in this form only: high",
+"value": 98.468172,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in this form only: rate_contradicted",
+"value": 11.310393,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in this form only: rate_supported",
+"value": 70.965374,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, raw answers: alloys judged in this form only: share_contradicted",
+"value": 25.757576,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: all alloys of the form: alloys",
+"value": 78,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: all alloys of the form: gap",
+"value": 18.207577,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: all alloys of the form: low",
+"value": -4.925264,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: all alloys of the form: high",
+"value": 41.340418,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: all alloys of the form: rate_contradicted",
+"value": 49.965637,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: all alloys of the form: rate_supported",
+"value": 75.466437,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: all alloys of the form: share_contradicted",
+"value": 19.22983,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: alloys judged in both forms: alloys",
+"value": 74,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: alloys judged in both forms: gap",
+"value": 19.169679,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: alloys judged in both forms: low",
+"value": -3.784727,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: alloys judged in both forms: high",
+"value": 42.124085,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: alloys judged in both forms: rate_contradicted",
+"value": 49.965637,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: alloys judged in both forms: rate_supported",
+"value": 76.282847,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: alloys judged in both forms: share_contradicted",
+"value": 20.26928,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: alloys judged in this form only: alloys",
+"value": 4,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: alloys judged in this form only: rate_supported",
+"value": 63.42424,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: test half, published table: alloys judged in this form only: share_contradicted",
+"value": 0.0,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: all alloys of the form: alloys",
+"value": 248,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: all alloys of the form: gap",
+"value": 35.716398,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: all alloys of the form: low",
+"value": 23.762229,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: all alloys of the form: high",
+"value": 47.670568,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: all alloys of the form: rate_contradicted",
+"value": 39.48456,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: all alloys of the form: rate_supported",
+"value": 78.626618,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: all alloys of the form: share_contradicted",
+"value": 28.963109,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in both forms: alloys",
+"value": 169,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in both forms: gap",
+"value": 32.139481,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in both forms: low",
+"value": 18.636779,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in both forms: high",
+"value": 45.642184,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in both forms: rate_contradicted",
+"value": 40.163035,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in both forms: rate_supported",
+"value": 78.05066,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in both forms: share_contradicted",
+"value": 28.005036,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in this form only: alloys",
+"value": 79,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in this form only: gap",
+"value": 34.381896,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in this form only: low",
+"value": 11.882236,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in this form only: high",
+"value": 56.881556,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in this form only: rate_contradicted",
+"value": 38.173898,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in this form only: rate_supported",
+"value": 79.912446,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, raw answers: alloys judged in this form only: share_contradicted",
+"value": 31.012658,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: all alloys of the form: alloys",
+"value": 184,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: all alloys of the form: gap",
+"value": 24.943367,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: all alloys of the form: low",
+"value": 12.459489,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: all alloys of the form: high",
+"value": 37.427245,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: all alloys of the form: rate_contradicted",
+"value": 44.932273,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: all alloys of the form: rate_supported",
+"value": 76.855955,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: all alloys of the form: share_contradicted",
+"value": 27.457547,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in both forms: alloys",
+"value": 169,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in both forms: gap",
+"value": 27.961928,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in both forms: low",
+"value": 15.491119,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in both forms: high",
+"value": 40.432736,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in both forms: rate_contradicted",
+"value": 43.178269,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in both forms: rate_supported",
+"value": 77.604073,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in both forms: share_contradicted",
+"value": 28.119459,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in this form only: alloys",
+"value": 15,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in this form only: gap",
+"value": -28.501546,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in this form only: low",
+"value": -48.818969,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in this form only: high",
+"value": -8.184123,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in this form only: rate_contradicted",
+"value": 72.716793,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in this form only: rate_supported",
+"value": 69.28263,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "both forms: all alloys, published table: alloys judged in this form only: share_contradicted",
+"value": 20.0,
+"file": "results/later/both_forms.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: another paper: alloys",
+"value": 349,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: another paper: right",
+"value": 72.392084,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: another paper: other_paper",
+"value": 71.540553,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: another paper: lead",
+"value": 0.85153,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: another paper: low",
+"value": -4.404206,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: another paper: high",
+"value": 6.107267,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: a reliably read paper: alloys",
+"value": 245,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: a reliably read paper: right",
+"value": 75.898471,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: a reliably read paper: other_paper",
+"value": 78.264244,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: a reliably read paper: lead",
+"value": -2.365773,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: a reliably read paper: low",
+"value": -8.513706,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: a reliably read paper: high",
+"value": 3.78216,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: a paper read by people: alloys",
+"value": 130,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: a paper read by people: right",
+"value": 69.696206,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: a paper read by people: other_paper",
+"value": 68.383676,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: a paper read by people: lead",
+"value": 1.31253,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: a paper read by people: low",
+"value": -5.435901,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: the model: a paper read by people: high",
+"value": 8.06096,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: another paper: alloys",
+"value": 349,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: another paper: right",
+"value": 70.084513,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: another paper: other_paper",
+"value": 71.540553,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: another paper: lead",
+"value": -1.45604,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: another paper: low",
+"value": -7.121124,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: another paper: high",
+"value": 4.209044,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: a reliably read paper: alloys",
+"value": 245,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: a reliably read paper: right",
+"value": 71.870967,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: a reliably read paper: other_paper",
+"value": 78.264244,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: a reliably read paper: lead",
+"value": -6.393277,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: a reliably read paper: low",
+"value": -12.873121,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: a reliably read paper: high",
+"value": 0.086567,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: a paper read by people: alloys",
+"value": 130,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: a paper read by people: right",
+"value": 67.669139,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: a paper read by people: other_paper",
+"value": 68.383676,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: a paper read by people: lead",
+"value": -0.714538,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: a paper read by people: low",
+"value": -9.807878,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: nearest alloys: a paper read by people: high",
+"value": 8.378802,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: another paper: alloys",
+"value": 349,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: another paper: right",
+"value": 65.449465,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: another paper: other_paper",
+"value": 71.540553,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: another paper: lead",
+"value": -6.091088,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: another paper: low",
+"value": -12.453845,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: another paper: high",
+"value": 0.271669,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: a reliably read paper: alloys",
+"value": 245,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: a reliably read paper: right",
+"value": 71.005032,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: a reliably read paper: other_paper",
+"value": 78.264244,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: a reliably read paper: lead",
+"value": -7.259212,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: a reliably read paper: low",
+"value": -14.446624,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: a reliably read paper: high",
+"value": -0.0718,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: a paper read by people: alloys",
+"value": 130,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: a paper read by people: right",
+"value": 73.568625,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: a paper read by people: other_paper",
+"value": 68.383676,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: a paper read by people: lead",
+"value": 5.184949,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: a paper read by people: low",
+"value": -4.080284,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: best published rule: a paper read by people: high",
+"value": 14.450182,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: another paper: alloys",
+"value": 349,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: another paper: right",
+"value": 63.441368,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: another paper: other_paper",
+"value": 71.540553,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: another paper: lead",
+"value": -8.099185,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: another paper: low",
+"value": -15.473949,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: another paper: high",
+"value": -0.724422,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: a reliably read paper: alloys",
+"value": 245,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: a reliably read paper: right",
+"value": 68.346364,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: a reliably read paper: other_paper",
+"value": 78.264244,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: a reliably read paper: lead",
+"value": -9.91788,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: a reliably read paper: low",
+"value": -17.689742,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: a reliably read paper: high",
+"value": -2.146019,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: a paper read by people: alloys",
+"value": 130,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: a paper read by people: right",
+"value": 70.012114,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: a paper read by people: other_paper",
+"value": 68.383676,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: a paper read by people: lead",
+"value": 1.628438,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: a paper read by people: low",
+"value": -8.212605,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: test half, raw answers: always none: a paper read by people: high",
+"value": 11.469481,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of its own: another paper: alloys",
+"value": 349,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of its own: another paper: right",
+"value": 78.697491,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of its own: another paper: other_paper",
+"value": 71.871968,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of its own: another paper: lead",
+"value": 6.825524,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of its own: a reliably read paper: alloys",
+"value": 245,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of its own: a reliably read paper: right",
+"value": 78.213906,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of its own: a reliably read paper: other_paper",
+"value": 77.952283,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of its own: a reliably read paper: lead",
+"value": 0.261622,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of its own: a paper read by people: alloys",
+"value": 130,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of its own: a paper read by people: right",
+"value": 76.463169,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of its own: a paper read by people: other_paper",
+"value": 74.093228,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of its own: a paper read by people: lead",
+"value": 2.369941,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of the main line: another paper: alloys",
+"value": 349,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of the main line: another paper: right",
+"value": 84.552276,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of the main line: another paper: other_paper",
+"value": 82.650346,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of the main line: another paper: lead",
+"value": 1.90193,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of the main line: a reliably read paper: alloys",
+"value": 245,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of the main line: a reliably read paper: right",
+"value": 84.015964,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of the main line: a reliably read paper: other_paper",
+"value": 89.430235,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of the main line: a reliably read paper: lead",
+"value": -5.414272,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of the main line: a paper read by people: alloys",
+"value": 130,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of the main line: a paper read by people: right",
+"value": 82.074339,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of the main line: a paper read by people: other_paper",
+"value": 81.924499,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: 1/4 each, h of the main line: a paper read by people: lead",
+"value": 0.14984,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: chance reading of the four classes, h of the main line: another paper: alloys",
+"value": 349,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: chance reading of the four classes, h of the main line: another paper: right",
+"value": 83.179695,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: chance reading of the four classes, h of the main line: another paper: other_paper",
+"value": 79.936626,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: chance reading of the four classes, h of the main line: another paper: lead",
+"value": 3.24307,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: chance reading of the four classes, h of the main line: a reliably read paper: alloys",
+"value": 245,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: chance reading of the four classes, h of the main line: a reliably read paper: right",
+"value": 82.642944,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: chance reading of the four classes, h of the main line: a reliably read paper: other_paper",
+"value": 86.728426,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: chance reading of the four classes, h of the main line: a reliably read paper: lead",
+"value": -4.085482,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: chance reading of the four classes, h of the main line: a paper read by people: alloys",
+"value": 130,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: chance reading of the four classes, h of the main line: a paper read by people: right",
+"value": 80.874449,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: chance reading of the four classes, h of the main line: a paper read by people: other_paper",
+"value": 80.25532,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: test half, raw answers: chance reading of the four classes, h of the main line: a paper read by people: lead",
+"value": 0.61913,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: another paper: alloys",
+"value": 745,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: another paper: right",
+"value": 71.234695,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: another paper: other_paper",
+"value": 71.668924,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: another paper: lead",
+"value": -0.434229,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: another paper: low",
+"value": -3.890758,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: another paper: high",
+"value": 3.0223,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: a reliably read paper: alloys",
+"value": 530,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: a reliably read paper: right",
+"value": 74.0651,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: a reliably read paper: other_paper",
+"value": 77.282292,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: a reliably read paper: lead",
+"value": -3.217192,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: a reliably read paper: low",
+"value": -7.56482,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: a reliably read paper: high",
+"value": 1.130435,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: a paper read by people: alloys",
+"value": 276,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: a paper read by people: right",
+"value": 66.477159,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: a paper read by people: other_paper",
+"value": 71.507412,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: a paper read by people: lead",
+"value": -5.030253,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: a paper read by people: low",
+"value": -10.316672,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: the model: a paper read by people: high",
+"value": 0.256165,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: another paper: alloys",
+"value": 745,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: another paper: right",
+"value": 69.853693,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: another paper: other_paper",
+"value": 71.668924,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: another paper: lead",
+"value": -1.815231,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: another paper: low",
+"value": -5.485095,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: another paper: high",
+"value": 1.854634,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: a reliably read paper: alloys",
+"value": 530,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: a reliably read paper: right",
+"value": 72.830139,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: a reliably read paper: other_paper",
+"value": 77.282292,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: a reliably read paper: lead",
+"value": -4.452152,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: a reliably read paper: low",
+"value": -9.175584,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: a reliably read paper: high",
+"value": 0.271279,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: a paper read by people: alloys",
+"value": 276,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: a paper read by people: right",
+"value": 69.2929,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: a paper read by people: other_paper",
+"value": 71.507412,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: a paper read by people: lead",
+"value": -2.214513,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: a paper read by people: low",
+"value": -8.042863,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: nearest alloys: a paper read by people: high",
+"value": 3.613838,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: another paper: alloys",
+"value": 745,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: another paper: right",
+"value": 68.344786,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: another paper: other_paper",
+"value": 71.668924,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: another paper: lead",
+"value": -3.324138,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: another paper: low",
+"value": -8.090603,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: another paper: high",
+"value": 1.442327,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: a reliably read paper: alloys",
+"value": 530,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: a reliably read paper: right",
+"value": 75.284552,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: a reliably read paper: other_paper",
+"value": 77.282292,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: a reliably read paper: lead",
+"value": -1.99774,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: a reliably read paper: low",
+"value": -7.797994,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: a reliably read paper: high",
+"value": 3.802514,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: a paper read by people: alloys",
+"value": 276,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: a paper read by people: right",
+"value": 76.641235,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: a paper read by people: other_paper",
+"value": 71.507412,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: a paper read by people: lead",
+"value": 5.133823,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: a paper read by people: low",
+"value": -1.064866,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: best published rule: a paper read by people: high",
+"value": 11.332512,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: another paper: alloys",
+"value": 745,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: another paper: right",
+"value": 66.154292,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: another paper: other_paper",
+"value": 71.668924,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: another paper: lead",
+"value": -5.514632,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: another paper: low",
+"value": -11.156152,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: another paper: high",
+"value": 0.126888,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: a reliably read paper: alloys",
+"value": 530,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: a reliably read paper: right",
+"value": 73.499,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: a reliably read paper: other_paper",
+"value": 77.282292,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: a reliably read paper: lead",
+"value": -3.783292,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: a reliably read paper: low",
+"value": -10.241324,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: a reliably read paper: high",
+"value": 2.674741,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: a paper read by people: alloys",
+"value": 276,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: a paper read by people: right",
+"value": 75.490512,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: a paper read by people: other_paper",
+"value": 71.507412,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: a paper read by people: lead",
+"value": 3.983099,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: a paper read by people: low",
+"value": -3.081553,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "further phase: all alloys, raw answers: always none: a paper read by people: high",
+"value": 11.047752,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of its own: another paper: alloys",
+"value": 745,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of its own: another paper: right",
+"value": 79.949048,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of its own: another paper: other_paper",
+"value": 75.312033,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of its own: another paper: lead",
+"value": 4.637015,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of its own: a reliably read paper: alloys",
+"value": 530,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of its own: a reliably read paper: right",
+"value": 80.549497,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of its own: a reliably read paper: other_paper",
+"value": 81.459541,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of its own: a reliably read paper: lead",
+"value": -0.910044,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of its own: a paper read by people: alloys",
+"value": 276,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of its own: a paper read by people: right",
+"value": 77.640976,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of its own: a paper read by people: other_paper",
+"value": 78.321676,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of its own: a paper read by people: lead",
+"value": -0.680701,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of the main line: another paper: alloys",
+"value": 745,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of the main line: another paper: right",
+"value": 84.801352,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of the main line: another paper: other_paper",
+"value": 84.590019,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of the main line: another paper: lead",
+"value": 0.211333,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of the main line: a reliably read paper: alloys",
+"value": 530,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of the main line: a reliably read paper: right",
+"value": 85.454824,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of the main line: a reliably read paper: other_paper",
+"value": 92.003241,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of the main line: a reliably read paper: lead",
+"value": -6.548417,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of the main line: a paper read by people: alloys",
+"value": 276,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of the main line: a paper read by people: right",
+"value": 82.289464,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of the main line: a paper read by people: other_paper",
+"value": 88.855646,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: 1/4 each, h of the main line: a paper read by people: lead",
+"value": -6.566181,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: chance reading of the four classes, h of the main line: another paper: alloys",
+"value": 745,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: chance reading of the four classes, h of the main line: another paper: right",
+"value": 83.670569,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: chance reading of the four classes, h of the main line: another paper: other_paper",
+"value": 82.351404,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: chance reading of the four classes, h of the main line: another paper: lead",
+"value": 1.319165,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: chance reading of the four classes, h of the main line: a reliably read paper: alloys",
+"value": 530,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: chance reading of the four classes, h of the main line: a reliably read paper: right",
+"value": 84.315442,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: chance reading of the four classes, h of the main line: a reliably read paper: other_paper",
+"value": 89.668543,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: chance reading of the four classes, h of the main line: a reliably read paper: lead",
+"value": -5.353101,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: chance reading of the four classes, h of the main line: a paper read by people: alloys",
+"value": 276,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: chance reading of the four classes, h of the main line: a paper read by people: right",
+"value": 81.205072,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: chance reading of the four classes, h of the main line: a paper read by people: other_paper",
+"value": 86.732957,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "lattice: all alloys, raw answers: chance reading of the four classes, h of the main line: a paper read by people: lead",
+"value": -5.527885,
+"file": "results/later/yes_or_no.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper: alloys",
+"value": 57,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper: gap",
+"value": 18.973066,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper: low",
+"value": -3.03589,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper: high",
+"value": 40.982023,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper: rate_contradicted",
+"value": 48.169242,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper: rate_supported",
+"value": 73.848701,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper: share_contradicted",
+"value": 35.032342,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model: alloys",
+"value": 57,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model: gap",
+"value": 13.503146,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model: low",
+"value": -9.63398,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model: high",
+"value": 36.640273,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model: rate_contradicted",
+"value": 45.266958,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model: rate_supported",
+"value": 69.78886,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model: share_contradicted",
+"value": 20.130067,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: nearest alloys: alloys",
+"value": 57,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: nearest alloys: gap",
+"value": 15.73348,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: nearest alloys: low",
+"value": -2.685086,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: nearest alloys: high",
+"value": 34.152046,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: nearest alloys: rate_contradicted",
+"value": 47.349391,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: nearest alloys: rate_supported",
+"value": 71.66776,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: nearest alloys: share_contradicted",
+"value": 28.024803,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: best published rule: alloys",
+"value": 57,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: best published rule: gap",
+"value": 9.060454,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: best published rule: low",
+"value": -28.244079,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: best published rule: high",
+"value": 46.364987,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: best published rule: rate_contradicted",
+"value": 55.082932,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: best published rule: rate_supported",
+"value": 72.793665,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: best published rule: share_contradicted",
+"value": 44.837669,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper as recorded: alloys",
+"value": 57,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper as recorded: gap",
+"value": 14.545032,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper as recorded: low",
+"value": -2.9741,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper as recorded: high",
+"value": 32.064163,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper as recorded: rate_contradicted",
+"value": 52.497146,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper as recorded: rate_supported",
+"value": 73.315847,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: another paper as recorded: share_contradicted",
+"value": 40.65221,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model minus another paper: alloys",
+"value": 57,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model minus another paper: gap",
+"value": -5.46992,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model minus another paper: low",
+"value": -37.27297,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model minus another paper: high",
+"value": 26.333129,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model minus another paper as recorded: alloys",
+"value": 57,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model minus another paper as recorded: gap",
+"value": -1.041886,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model minus another paper as recorded: low",
+"value": -29.86347,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, raw answers: the model minus another paper as recorded: high",
+"value": 27.779699,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper: alloys",
+"value": 52,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper: gap",
+"value": 1.509094,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper: low",
+"value": -19.751671,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper: high",
+"value": 22.76986,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper: rate_contradicted",
+"value": 66.167611,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper: rate_supported",
+"value": 73.51575,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper: share_contradicted",
+"value": 28.708158,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model: alloys",
+"value": 52,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model: gap",
+"value": -5.314869,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model: low",
+"value": -28.55704,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model: high",
+"value": 17.927301,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model: rate_contradicted",
+"value": 67.647656,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model: rate_supported",
+"value": 72.301053,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model: share_contradicted",
+"value": 19.22936,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: nearest alloys: alloys",
+"value": 52,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: nearest alloys: gap",
+"value": -6.194432,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: nearest alloys: low",
+"value": -25.922057,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: nearest alloys: high",
+"value": 13.533194,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: nearest alloys: rate_contradicted",
+"value": 70.609713,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: nearest alloys: rate_supported",
+"value": 71.699669,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: nearest alloys: share_contradicted",
+"value": 26.921668,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: best published rule: alloys",
+"value": 52,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: best published rule: gap",
+"value": 37.821562,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: best published rule: low",
+"value": 23.724621,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: best published rule: high",
+"value": 51.918502,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: best published rule: rate_contradicted",
+"value": 59.026099,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: best published rule: rate_supported",
+"value": 81.047225,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: best published rule: share_contradicted",
+"value": 43.780642,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper as recorded: alloys",
+"value": 52,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper as recorded: gap",
+"value": 1.137468,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper as recorded: low",
+"value": -14.936929,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper as recorded: high",
+"value": 17.211864,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper as recorded: rate_contradicted",
+"value": 67.818388,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper as recorded: rate_supported",
+"value": 73.393047,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: another paper as recorded: share_contradicted",
+"value": 35.640068,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model minus another paper: alloys",
+"value": 52,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model minus another paper: gap",
+"value": -6.823963,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model minus another paper: low",
+"value": -41.960204,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model minus another paper: high",
+"value": 28.312277,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model minus another paper as recorded: alloys",
+"value": 52,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model minus another paper as recorded: gap",
+"value": -6.452337,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model minus another paper as recorded: low",
+"value": -37.709789,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: test half, published table: the model minus another paper as recorded: high",
+"value": 24.805115,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper: alloys",
+"value": 140,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper: gap",
+"value": 19.541587,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper: low",
+"value": 6.331834,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper: high",
+"value": 32.751339,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper: rate_contradicted",
+"value": 47.938056,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper: rate_supported",
+"value": 75.447253,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper: share_contradicted",
+"value": 34.464594,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model: alloys",
+"value": 140,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model: gap",
+"value": 16.319615,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model: low",
+"value": 3.003353,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model: high",
+"value": 29.635876,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model: rate_contradicted",
+"value": 49.435358,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model: rate_supported",
+"value": 71.795037,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model: share_contradicted",
+"value": 26.067984,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: nearest alloys: alloys",
+"value": 140,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: nearest alloys: gap",
+"value": 21.365746,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: nearest alloys: low",
+"value": 8.317166,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: nearest alloys: high",
+"value": 34.414326,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: nearest alloys: rate_contradicted",
+"value": 44.212821,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: nearest alloys: rate_supported",
+"value": 73.476261,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: nearest alloys: share_contradicted",
+"value": 25.663222,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: best published rule: alloys",
+"value": 140,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: best published rule: gap",
+"value": 10.657238,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: best published rule: low",
+"value": -3.658427,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: best published rule: high",
+"value": 24.972903,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: best published rule: rate_contradicted",
+"value": 51.9164,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: best published rule: rate_supported",
+"value": 75.943944,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: best published rule: share_contradicted",
+"value": 41.525776,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper as recorded: alloys",
+"value": 140,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper as recorded: gap",
+"value": 16.326354,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper as recorded: low",
+"value": 5.775793,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper as recorded: high",
+"value": 26.876914,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper as recorded: rate_contradicted",
+"value": 52.128453,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper as recorded: rate_supported",
+"value": 74.969338,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: another paper as recorded: share_contradicted",
+"value": 39.416242,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model minus another paper: alloys",
+"value": 140,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model minus another paper: gap",
+"value": -3.221972,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model minus another paper: low",
+"value": -21.218365,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model minus another paper: high",
+"value": 14.774421,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model minus another paper as recorded: alloys",
+"value": 140,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model minus another paper as recorded: gap",
+"value": -0.006739,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model minus another paper as recorded: low",
+"value": -16.125723,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, raw answers: the model minus another paper as recorded: high",
+"value": 16.112245,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper: alloys",
+"value": 126,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper: gap",
+"value": 13.329316,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper: low",
+"value": 0.299937,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper: high",
+"value": 26.358694,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper: rate_contradicted",
+"value": 51.467898,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper: rate_supported",
+"value": 76.541007,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper: share_contradicted",
+"value": 31.842583,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model: alloys",
+"value": 126,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model: gap",
+"value": 12.147796,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model: low",
+"value": 0.690617,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model: high",
+"value": 23.604975,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model: rate_contradicted",
+"value": 53.523784,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model: rate_supported",
+"value": 74.006419,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model: share_contradicted",
+"value": 26.604672,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: nearest alloys: alloys",
+"value": 126,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: nearest alloys: gap",
+"value": 9.648195,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: nearest alloys: low",
+"value": -1.568358,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: nearest alloys: high",
+"value": 20.864747,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: nearest alloys: rate_contradicted",
+"value": 54.092123,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: nearest alloys: rate_supported",
+"value": 74.125345,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: nearest alloys: share_contradicted",
+"value": 27.795148,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: best published rule: alloys",
+"value": 126,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: best published rule: gap",
+"value": 22.763174,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: best published rule: low",
+"value": 11.489756,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: best published rule: high",
+"value": 34.036593,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: best published rule: rate_contradicted",
+"value": 50.143739,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: best published rule: rate_supported",
+"value": 79.058289,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: best published rule: share_contradicted",
+"value": 36.318076,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper as recorded: alloys",
+"value": 126,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper as recorded: gap",
+"value": 10.906867,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper as recorded: low",
+"value": 0.381488,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper as recorded: high",
+"value": 21.432247,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper as recorded: rate_contradicted",
+"value": 55.822984,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper as recorded: rate_supported",
+"value": 76.137284,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: another paper as recorded: share_contradicted",
+"value": 37.314615,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model minus another paper: alloys",
+"value": 126,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model minus another paper: gap",
+"value": -1.181519,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model minus another paper: low",
+"value": -19.286923,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model minus another paper: high",
+"value": 16.923885,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model minus another paper as recorded: alloys",
+"value": 126,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model minus another paper as recorded: gap",
+"value": 1.240929,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model minus another paper as recorded: low",
+"value": -14.958904,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
+},
+{
+"key": "third paper: all alloys, published table: the model minus another paper as recorded: high",
+"value": 17.440762,
+"file": "results/later/another_paper.csv",
+"within": 2e-05
 }
 ]

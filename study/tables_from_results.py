@@ -33,7 +33,7 @@ def put(folder, name, head, out):
 
 
 def r1(x):
-    return "" if x in ("", None) else round(float(x), 1) + 0.0
+    return "" if x in ("", None, "nan") else round(float(x), 1) + 0.0
 
 
 def main(folder):
@@ -74,7 +74,17 @@ def main(folder):
     put(folder, "tests", ["question", "measured", "yes_if", "no_if", "value", "low", "high", "alloys", "outcome"], [[q, m, a, b, *(r1(N[f"second: {k}: {x}"]) for x in ("value", "low", "high")), int(N[f"second: {k}: alloys"]), {"held": "yes", "refuted": "no", "open": "stayed open"}[N[f"second: {h} outcome"]]] for h, k, q, m, a, b in T])
     D = {(r["pairs"], r["classes"]): r for r in rows("all_alloys", "disagreement.csv")}
     word = {"both read by A": "both read by collection A", "both read by B": "both read by collection B", "one read by A, one by B": "one read by A, one by B", "both read by people": "both read by people (C, M)", "papers with an author in common": "papers with an author in common (left out everywhere else)"}
-    put(folder, "disagreement", ["pairs", "alloys", "as_read", "repaired", "half", "lattice", "lattice_half", "further", "further_half"], [[word.get(p, p), int(D[p, "four"]["alloys"]), r1(D[p, "four"]["seen"]), *(r1(D[p, c][k]) for c in ("four", "lattice", "further") for k in ("repaired", "half width 2"))] for p, c in D if c == "four"])
+    put(folder, "disagreement", ["pairs", "alloys", "as_read", "repaired", "half", "lattice", "lattice_half"], [[word.get(p, p), int(D[p, "four"]["alloys"]), r1(D[p, "four"]["seen"]), *(r1(D[p, c][k]) for c in ("four", "lattice") for k in ("repaired", "half width 2"))] for p, c in D if c == "four"])
+    beside = {"another paper": "any other paper", "a reliably read paper": "a paper that people or the more careful collection read", "a paper read by people": "a paper that people read"}
+    way = {"lattice, 1/4 each, h of its own": "share of right readings measured on the lattice", "lattice, 1/4 each, h of the main line": "share of right readings of the four tests", "lattice, chance reading of the four classes, h of the main line": "the same, and a misread report follows the four classes of the tests"}
+    say = {"the model": WHO["the model"], "nearest alloys": WHO["nearest alloys"], "best published rule": WHO["Omega and size"], "always none": "always no", "another paper": "a second paper", "another paper as recorded": "a second paper, as it was recorded",
+           "the model minus another paper": "the model minus a second paper", "the model minus another paper as recorded": "the model minus a second paper, as it was recorded"}
+    parts = rows("later", "yes_or_no.csv")                                    # added last: the counting of the four tests, also for the parts of a class
+    put(folder, "further", ["alloys_of", "source", "beside", "alloys", "right", "other", "lead", "low", "high"], [[WHERE[r["where"]][0], say[r["source"]], beside[r["beside"]], int(r["alloys"]), *(r1(r[k]) for k in ("right", "other_paper", "lead", "low", "high"))] for r in parts if r["question"] == "further phase"])
+    put(folder, "lattice", ["alloys_of", "way", "beside", "alloys", "right", "other", "lead"], [[WHERE[r["where"]][0], way[r["question"]], beside[r["beside"]], int(r["alloys"]), *(r1(r[k]) for k in ("right", "other_paper", "lead"))] for r in parts if r["question"] in way])
+    put(folder, "another_paper", ["alloys_of", "reading", "source", "alloys", "reports", "contradicted", "rate_contradicted", "rate_supported", *G], [[*WHERE[r["where"]], say[r["source"]], int(r["alloys"]), int(r["reports"]), *(r1(r[k]) for k in ("share_contradicted", "rate_contradicted", "rate_supported", *G))] for r in rows("later", "another_paper.csv")])
+    put(folder, "both_forms", ["alloys_of", "reading", "part", "alloys", "reports", "contradicted", "rate_contradicted", "rate_supported", *G], [[*WHERE[r["where"]], r["part"], int(r["alloys"]), int(r["reports"]), int(r["contradicted"]), *(r1(r[k]) for k in ("rate_contradicted", "rate_supported", *G))] for r in rows("later", "both_forms.csv")])
+    put(folder, "alloy_kinds", ["kind", "alloys"], [[r["kind"].replace("Liu or Chizhevskiy", "collection A or B").replace("Machaka or Borg", "collection C or M"), int(r["alloys"])] for r in rows("later", "alloy_kinds.csv")])
     state = {"cast": "cast", "heat": "annealed or worked", "powder": "powder route, additive manufacturing"}
     put(folder, "processing", ["one", "other", "alloys", "differ", "half"], [[state[r["state in one paper"]], state[r["state in the other"]], int(r["alloys"]), r1(r["disagree repaired"]), r1(r["half width 2"])] for r in rows("all_alloys", "pairs_of_states.csv")])
     put(folder, "several", ["others", "alloys", "commonest", "one"], [[int(r["other papers"]), int(r["alloys"]), r1(r["commonest class of them right"]), r1(r["one of them right"])] for r in rows("all_alloys", "several_papers.csv")])
