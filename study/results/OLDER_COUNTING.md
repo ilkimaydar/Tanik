@@ -10,7 +10,7 @@ One report cannot follow both rules. Since 26 December 2026 we use the second on
 | all alloys, right of 100 | older counting | counting of the tests |
 |---|---|---|
 | always no | 70 | 66 |
-| best published rule | 72 | 68 |
+| published rule (Ω, size) | 72 | 68 |
 | nearest alloys | 71 | 70 |
 | the model | 73 | 71 |
 | another paper | 76 | 72 |

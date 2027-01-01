@@ -102,13 +102,13 @@ The model minus the paper is -3 [-21, 15]: a second paper shows no clearly large
 
 **Who foretells the next report best?** Right of 100, mean over all 745 alloys:
 
-| boosted trees | support vectors | small network | our forest | another paper | nearest alloys | best published rule |
+| boosted trees | support vectors | small network | our forest | another paper | nearest alloys | published rule (Ω, size) |
 |---|---|---|---|---|---|---|
 | 68.0 | 66.8 | 66.7 | 65.6 | 64.8 | 63.4 | 52.5 |
 
 Our main test asked whether the forest stays at most five points behind another paper. **It stayed open:** the forest was 2.3 points better than any other paper [-3.2, 7.8], but 5.4 points worse than a paper that had been read with more care [-12.1, 1.3]. All tables: [`results_tanik/tables/tables.md`](results_tanik/tables/tables.md).
 
-**Is there a further phase, yes or no?** This narrower question was looked at afterwards, on all alloys. Whoever always says no is right in 66 of 100 cases, the best published rule in 68, the model in 71, another paper in 72. Beside another paper the model stands level (0 [-4, 3] points), beside one that had been read with more care 3 points lower (-3 [-8, 1]), and zero lies inside both intervals. For the lattice alone it is 5 points ahead of another paper [2, 7] and 1 point behind the more careful one [-4, 2]. Both results depend on how misreadings are taken out, so we do not conclude who knows these parts better. Some of the stored files still hold an older counting of the first question; [`study/results/OLDER_COUNTING.md`](study/results/OLDER_COUNTING.md) names them.
+**Is there a further phase, yes or no?** This narrower question was looked at afterwards, on all alloys. Whoever always says no is right in 66 of 100 cases, the published rule on Ω and size in 68, the model in 71, another paper in 72. Beside another paper the model stands level (0 [-4, 3] points), beside one that had been read with more care 3 points lower (-3 [-8, 1]), and zero lies inside both intervals. For the lattice alone it is 5 points ahead of another paper [2, 7] and 1 point behind the more careful one [-4, 2]. Both results depend on how misreadings are taken out, so we do not conclude who knows these parts better. Some of the stored files still hold an older counting of the first question; [`study/results/OLDER_COUNTING.md`](study/results/OLDER_COUNTING.md) names them.
 
 **The model of this package** is the same forest. The experiments also hid every paper on the alloy; the package holds counts and no papers, so it cannot. On our 745 alloys it names the class of the experiments in 88 of 100 cases, and of its five groups of reports 26, 60, 79, 81 and 90 of 100 were confirmed. These are the numbers that `ask` prints.
 
