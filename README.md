@@ -115,7 +115,7 @@ Our main test asked whether the forest stays at most five points behind another 
 
 ## Where it does not help
 
-* **A contradiction does not say that a paper is wrong.** One contradicted report in three is confirmed. Cooling rate, annealing and powder routes matter for phases, too, and the model does not know them: if both samples were made from powder, papers disagree in 51 of 100 cases, if both were cast, in 29. Powder routes may vary more, or their phases may be harder to see. Read the paper first.
+* **A contradiction does not say that a paper is wrong.** One contradicted report in three is confirmed. Cooling rate, annealing and powder routes matter for phases, too, and the model does not know them: if both samples were made from powder, papers disagree in 51 of 100 cases, if both were cast, in 29. It may be that samples made from powder differ more from one another, or that their phases are more easily missed. Read the paper first.
 * **The evidence is thin.** On the half that decides, 45 contradicted reports on 27 alloys carry the result.
 * **Much of the table was read by machines.** Two of the four collections were made by language models. We took out their misreadings on average, not alloy by alloy. A count for a single alloy can be off; open the papers before you rely on it.
 * **Similar alloys alone may not be enough.** Their vote had almost the same gap with papers of all years. With papers up to the year of the report it had none that can be told from zero.
