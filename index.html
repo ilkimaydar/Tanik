@@ -43,7 +43,7 @@ CoCrFeNiMo0.5, FCC + sigma</textarea></div><div class="scroll-box"><table><capti
 <section class="part" id="/limits" aria-labelledby="h-limits">
 <h2 id="h-limits">Where it does not help</h2>
 <ul>
-<li><b>A contradiction does not say that a paper is wrong.</b> One contradicted report in three is confirmed. Cooling rate, annealing and powder routes matter for phases, too, and the model does not know them: if both samples were made from powder, papers disagree in 51 of 100 cases, if both were cast, in 29. It may be that samples made from powder differ more from one another, or that their phases are more easily missed. Read the paper first.</li>
+<li><b>A contradiction does not say that a paper is wrong.</b> One contradicted report in three is confirmed. Cooling rate, annealing and powder routes can matter for phases, too, but explain only a part of the conflicts, and the model does not know them: if both samples were made from powder, papers disagree in 51 of 100 cases, if both were cast, in 29. It may be that samples made from powder differ more from one another, or that their phases are more easily missed. Read the paper first.</li>
 <li><b>The evidence is thin.</b> On the half that decides, 45 contradicted reports on 27 alloys carry the result.</li>
 <li><b>Much of the table was read by machines.</b> Two of the four collections were made by language models. We took out their misreadings on average, not alloy by alloy. A count for one alloy can be off; open the papers before you rely on it.</li>
 <li><b>Similar alloys alone may not be enough.</b> With papers up to the year of the report, their vote had no gap that can be told from zero.</li>
@@ -77,7 +77,7 @@ python -m tanik AlCoCrFeNi &quot;BCC + B2&quot;       # one alloy</code></pre>
 <ol>
 <li>Phases are sorted into four classes: only fcc (its ordered form L1<sub>2</sub> counts as fcc), only bcc (with B2), fcc and bcc, and a further phase, which is anything else beside them or alone.</li>
 <li>Three witnesses speak: the other papers on the alloy, a vote of the 25 most similar alloys, and a random forest grown without this alloy and its near twins. Similar means close in 15 numbers that follow from the composition.</li>
-<li>Reports that other papers had examined were ordered by the support for their class and cut into five groups. Each group has its count of confirmations, and your report is placed in one.</li>
+<li>Reports that two collections recorded alike, and that other papers had examined, were ordered by the support for their class and cut into five groups. Each group has its count of confirmations, and your report is placed in one.</li>
 </ol>
 <p>A model that has read the papers on an alloy repeats them. It then supports whatever they say, right or wrong.</p>
 <p>The vote runs in your browser from the counts of 5,983 alloys, and a test compares it with the package in 611 cases. The model’s shares were computed beforehand for 211 alloys. For any other alloy the page uses the vote, and the package grows the model in seconds.</p>
@@ -199,27 +199,27 @@ the commonest class of the table,33.8,4.8,-31.0,-38.4,-23.6,36.6,-26.9,-35.6,-18
         <p>One collection exists as raw answers of a language model, which we took, and as a table that its makers derived from them (another form).</p><p>Stored in <a href="#/results/file-repeat">repeat.csv</a>.</p></section>
 <section class="detail" id="/results/fifth-1"><h3>Reports in the lowest fifth of support</h3><ul><li>Mean share that the model gives to the reported class: 23 percent.</li>
         <li>Another paper confirmed, of 100: 27 on all alloys, 24 on the half that decides.</li></ul><p>Stored in <a href="#/results/file-fifths">fifths.csv</a>.</p></section>
-<section class="detail" id="/try/fifth-1"><h3>The lowest fifth of support</h3><p>Reports on alloys that other papers had examined were put in the order of the support for their class and cut into five equal groups.</p>
+<section class="detail" id="/try/fifth-1"><h3>The lowest fifth of support</h3><p>Reports that two collections recorded alike, on alloys that other papers had examined, were put in the order of the support for their class and cut into five equal groups.</p>
        <ul><li>Model of the package: support 0 to 36 percent, confirmed 26 of 100.</li>
        <li>Vote of similar alloys: support 0 to 34 percent, confirmed 31 of 100.</li></ul><p>Stored in <a href="#/results/file-fifths">fifths.csv</a>.</p></section>
 <section class="detail" id="/results/fifth-2"><h3>Reports in the second fifth of support</h3><ul><li>Mean share that the model gives to the reported class: 44 percent.</li>
         <li>Another paper confirmed, of 100: 56 on all alloys, 52 on the half that decides.</li></ul><p>Stored in <a href="#/results/file-fifths">fifths.csv</a>.</p></section>
-<section class="detail" id="/try/fifth-2"><h3>The second fifth of support</h3><p>Reports on alloys that other papers had examined were put in the order of the support for their class and cut into five equal groups.</p>
+<section class="detail" id="/try/fifth-2"><h3>The second fifth of support</h3><p>Reports that two collections recorded alike, on alloys that other papers had examined, were put in the order of the support for their class and cut into five equal groups.</p>
        <ul><li>Model of the package: support 36 to 60 percent, confirmed 60 of 100.</li>
        <li>Vote of similar alloys: support 34 to 55 percent, confirmed 59 of 100.</li></ul><p>Stored in <a href="#/results/file-fifths">fifths.csv</a>.</p></section>
 <section class="detail" id="/results/fifth-3"><h3>Reports in the middle fifth of support</h3><ul><li>Mean share that the model gives to the reported class: 62 percent.</li>
         <li>Another paper confirmed, of 100: 77 on all alloys, 88 on the half that decides.</li></ul><p>Stored in <a href="#/results/file-fifths">fifths.csv</a>.</p></section>
-<section class="detail" id="/try/fifth-3"><h3>The middle fifth of support</h3><p>Reports on alloys that other papers had examined were put in the order of the support for their class and cut into five equal groups.</p>
+<section class="detail" id="/try/fifth-3"><h3>The middle fifth of support</h3><p>Reports that two collections recorded alike, on alloys that other papers had examined, were put in the order of the support for their class and cut into five equal groups.</p>
        <ul><li>Model of the package: support 60 to 75 percent, confirmed 79 of 100.</li>
        <li>Vote of similar alloys: support 55 to 69 percent, confirmed 76 of 100.</li></ul><p>Stored in <a href="#/results/file-fifths">fifths.csv</a>.</p></section>
 <section class="detail" id="/results/fifth-4"><h3>Reports in the fourth fifth of support</h3><ul><li>Mean share that the model gives to the reported class: 75 percent.</li>
         <li>Another paper confirmed, of 100: 83 on all alloys, 72 on the half that decides.</li></ul><p>Stored in <a href="#/results/file-fifths">fifths.csv</a>.</p></section>
-<section class="detail" id="/try/fifth-4"><h3>The fourth fifth of support</h3><p>Reports on alloys that other papers had examined were put in the order of the support for their class and cut into five equal groups.</p>
+<section class="detail" id="/try/fifth-4"><h3>The fourth fifth of support</h3><p>Reports that two collections recorded alike, on alloys that other papers had examined, were put in the order of the support for their class and cut into five equal groups.</p>
        <ul><li>Model of the package: support 75 to 85 percent, confirmed 81 of 100.</li>
        <li>Vote of similar alloys: support 69 to 80 percent, confirmed 85 of 100.</li></ul><p>Stored in <a href="#/results/file-fifths">fifths.csv</a>.</p></section>
 <section class="detail" id="/results/fifth-5"><h3>Reports in the highest fifth of support</h3><ul><li>Mean share that the model gives to the reported class: 87 percent.</li>
         <li>Another paper confirmed, of 100: 93 on all alloys, 97 on the half that decides.</li></ul><p>Stored in <a href="#/results/file-fifths">fifths.csv</a>.</p></section>
-<section class="detail" id="/try/fifth-5"><h3>The highest fifth of support</h3><p>Reports on alloys that other papers had examined were put in the order of the support for their class and cut into five equal groups.</p>
+<section class="detail" id="/try/fifth-5"><h3>The highest fifth of support</h3><p>Reports that two collections recorded alike, on alloys that other papers had examined, were put in the order of the support for their class and cut into five equal groups.</p>
        <ul><li>Model of the package: support 85 to 100 percent, confirmed 90 of 100.</li>
        <li>Vote of similar alloys: support 80 to 100 percent, confirmed 86 of 100.</li></ul><p>Stored in <a href="#/results/file-fifths">fifths.csv</a>.</p></section>
 <section class="detail" id="/results/source-0"><h3>boosted trees</h3><ul><li>All alloys: right in 68.0 of 100; minus another paper +3.1 [−0.2, +6.5].</li>
