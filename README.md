@@ -147,7 +147,7 @@ Run inside [`study/`](study), after `pip install numpy scipy scikit-learn pandas
 
 The files are fetched with `python -c "from second_paper import sources as s; [s.fetch(n) for n in ('M', 'B', 'B_table', 'elements')]"`.
 
-**What cannot be computed from public files here.** The predictions of the study for single alloys are not stored (see below), so no analysis of this section fits a model again: no further seed of the model was tried, and the gap on all reports, not only those that two collections recorded alike, has not been counted. A person has not read the papers behind the contradicted reports.
+**What cannot be computed from public files here.** The predictions of the study for single alloys are not stored ([what is stored, and what is not](study/README.md#what-is-stored-and-what-is-not)), so no analysis of this section fits a model again: no further seed of the model was tried, and the gap on all reports, not only those that two collections recorded alike, has not been counted. A person has not read the papers behind the contradicted reports.
 
 ## Where it does not help
 
