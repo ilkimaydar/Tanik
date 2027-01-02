@@ -6,6 +6,7 @@ import importlib
 import importlib.util
 import os
 import pkgutil
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -46,6 +47,11 @@ def main():
     r = run("recount_from_alloys.py", "--quiet", cwd=study)
     check("our numbers again from the stored rows, by a second program", r.returncode == 0, last(r))
     with tempfile.TemporaryDirectory() as d:
+        shutil.copytree(os.path.join(study, "results", "sources_and_checks"), d, dirs_exist_ok=True)
+        r = run("added_later/second_count.py", ".", d, cwd=study)
+        got = (r.stdout.split() or [""])
+        check("the gaps added afterwards (other sources, classes, thresholds), by a second program", r.returncode == 0 and got[-1] == "PASS" and got[0] == got[2], last(r))
+    with tempfile.TemporaryDirectory() as d:
         r = run("tables_from_results.py", d, cwd=study)
         here = sorted(f for f in os.listdir(d) if f.endswith(".csv"))
         off = [f for f in here if not filecmp.cmp(os.path.join(d, f), os.path.join(ROOT, "results_tanik", "tables", f), shallow=False)]
@@ -61,6 +67,9 @@ def main():
                 continue
             r = run(f"tests/test_{t}.py", cwd=study)
             check(f"programs of the experiments: {say}", r.returncode == 0, last(r)[:900])
+        with tempfile.TemporaryDirectory() as d:
+            r = run("added_later/second_count_null_v2.py", ".", os.path.join("results", "accuracy_alone"), d, cwd=study)
+            check("the simulation of accuracy alone for the model, by a second program", r.returncode == 0 and last(r) == "all agree", last(r))
     else:
         print("left out: the programs of the experiments (pip install scipy)")
     print(f"{sum(DONE)} of {len(DONE)} checks passed")

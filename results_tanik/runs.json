@@ -46,6 +46,18 @@
    "minutes": 5,
    "what": "a further phase, yes or no, and the lattice; the alloys that both forms of one collection judge; a second paper in the place of the model; then all of it by a second program (on one processor)",
    "command": "python added_later/last_counts.py && python added_later/recount_last.py . results/later"
+  },
+  {
+   "name": "sources",
+   "minutes": 1,
+   "what": "added 1 January 2027, looked at afterwards: every source, the classes, thresholds, checks of the inference, the two forms of one collection, the published rules on M; with pandas; into new/ (timed on 2 processors, Python 3.13, numpy 2.5)",
+   "command": "python -c \"from second_paper import sources as s; [s.fetch(n) for n in ('M', 'B', 'B_table', 'elements')]\" && mkdir -p new/sources_and_checks && python added_later/rows_analyses.py . new/sources_and_checks && python added_later/class_intervals.py . new/sources_and_checks && python added_later/reading.py . data new/sources_and_checks && python added_later/borg/rules_on_borg.py data/M.csv data/elements.whl new/sources_and_checks/rules_on_borg.csv && python added_later/second_count.py . new/sources_and_checks"
+  },
+  {
+   "name": "accuracy",
+   "minutes": 2,
+   "what": "added 1 January 2027, looked at afterwards: the gap of a source that has its accuracy and nothing else, and two further counts; into new/ (timed on 2 processors, Python 3.13, numpy 2.5)",
+   "command": "mkdir -p new/accuracy_alone && python added_later/null_world.py . new/accuracy_alone && python added_later/second_count_null_v2.py . new/accuracy_alone new/accuracy_alone && python added_later/other_count_null.py . > new/accuracy_alone/other_count_null.txt"
   }
  ]
 }

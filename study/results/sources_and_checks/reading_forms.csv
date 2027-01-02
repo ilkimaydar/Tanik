@@ -1,0 +1,17 @@
+where,compared,reports,alloys,papers,percent,low,high
+all alloys,raw answers with people,12,12,5,58.333333333,0.0,93.333333333
+all alloys,published table with people,12,12,5,58.333333333,0.0,93.333333333
+all alloys,"raw minus table, against people",12,12,5,0.0,0.0,0.0
+all alloys,beyond chance: raw answers with people,12,12,5,51.428571429,,
+all alloys,beyond chance: published table with people,12,12,5,51.428571429,,
+all alloys,raw answers with published table,6823,2794,2927,92.583907372,91.618879577,93.525010586
+all alloys,only the raw answers hold,2756,1962,1088,28.771270488,,
+all alloys,only the published table holds,1935,890,1218,22.094085408,,
+test half,raw answers with people,6,6,3,66.666666667,0.0,100.0
+test half,published table with people,6,6,3,66.666666667,0.0,100.0
+test half,"raw minus table, against people",6,6,3,0.0,0.0,0.0
+test half,beyond chance: raw answers with people,6,6,3,70.588235294,,
+test half,beyond chance: published table with people,6,6,3,70.588235294,,
+test half,raw answers with published table,3351,1352,1935,92.599224112,91.366590361,93.733102909
+test half,only the raw answers hold,1337,960,737,28.519624573,,
+test half,only the published table holds,1116,455,804,24.983210208,,

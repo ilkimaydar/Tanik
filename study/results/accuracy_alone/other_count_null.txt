@@ -1,0 +1,76 @@
+OBS second judged 107 reports 2033 rows agree all 63.46 judged 70.57 observed-shares expected agree all 70.24 judged 72.32
+FIT second corrected alpha [0.421 0.334 0.267 0.592] fitted expected agree all 55.55 judged 58.45
+FIT second recorded alpha [0.5   0.404 0.329 0.708] fitted expected agree all 52.45 judged 54.76
+REACH second fitted 69.51
+EXP second fitted the model | right 74.39 | anywhere 49.2 mixed 49.18 | observed gap 42.58 0.1
+EXP second fitted boosting | right 75.19 | anywhere 49.2 mixed 49.18 | observed gap 45.97 0.1
+EXP second fitted logistic regression | right 73.89 | anywhere 49.2 mixed 49.18 | observed gap 38.66 0.1
+EXP second fitted neural network | right 74.05 | anywhere 49.2 mixed 49.18 | observed gap 38.73 0.2
+EXP second fitted support vectors | right 71.51 | anywhere 49.2 mixed 49.18 | observed gap 29.8 0.2
+EXP second fitted nearest alloys | right 73.19 | anywhere 49.2 mixed 49.18 | observed gap 36.35 0.2
+EXP second fitted Omega and size | right 47.21 | anywhere 22.85 mixed 17.76 | observed gap 15.21 0.3
+EXP second fitted enthalpy and size | right 45.59 | anywhere 19.31 mixed 16.23 | observed gap 13.62 0.4
+EXP second fitted entropy over size | right 51.14 | anywhere 22.88 mixed 21.7 | observed gap 12.7 0.4
+EXP second fitted packing | right 50.17 | anywhere 23.92 mixed 20.69 | observed gap 11.51 0.5
+EXP second fitted first window | right 41.86 | anywhere 17.39 mixed 12.9 | observed gap 0.44 0.6
+EXP second fitted electrons alone | right 45.03 | anywhere 21.43 mixed 15.72 | observed gap 10.56 0.7
+EXP second fitted refitted rule | right 52.79 | anywhere 25.69 mixed 23.49 | observed gap -3.42 0.8
+REACH second observed 77.75
+EXP second observed the model | right 74.39 | anywhere 40.43 mixed 39.6 | observed gap 42.58 0.8
+EXP second observed boosting | right 75.19 | anywhere 42.01 mixed 41.34 | observed gap 45.97 0.8
+EXP second observed logistic regression | right 73.89 | anywhere 39.55 mixed 38.58 | observed gap 38.66 0.8
+EXP second observed neural network | right 74.05 | anywhere 39.85 mixed 38.9 | observed gap 38.73 0.8
+EXP second observed support vectors | right 71.51 | anywhere 35.5 mixed 34.1 | observed gap 29.8 0.8
+EXP second observed nearest alloys | right 73.19 | anywhere 38.25 mixed 37.18 | observed gap 36.35 0.8
+EXP second observed Omega and size | right 47.21 | anywhere 15.67 mixed 20.43 | observed gap 15.21 0.8
+EXP second observed enthalpy and size | right 45.59 | anywhere 12.97 mixed 20.43 | observed gap 13.62 0.8
+EXP second observed entropy over size | right 51.14 | anywhere 14.95 mixed 20.43 | observed gap 12.7 0.8
+EXP second observed packing | right 50.17 | anywhere 16.13 mixed 20.43 | observed gap 11.51 0.8
+EXP second observed first window | right 41.86 | anywhere 11.81 mixed 20.43 | observed gap 0.44 0.8
+EXP second observed electrons alone | right 45.03 | anywhere 14.7 mixed 20.43 | observed gap 10.56 0.8
+EXP second observed refitted rule | right 52.79 | anywhere 17.05 mixed 20.43 | observed gap -3.42 0.8
+OBS all judged 248 reports 4408 rows agree all 64.84 judged 70.0 observed-shares expected agree all 71.49 judged 71.8
+FIT all corrected alpha [0.41  0.295 0.229 0.509] fitted expected agree all 57.27 judged 59.27
+FIT all recorded alpha [0.476 0.35  0.271 0.591] fitted expected agree all 54.65 judged 56.23
+REACH all fitted 69.97
+EXP all fitted the model | right 70.8 | anywhere 49.02 mixed 49.01 | observed gap 35.72 0.9
+EXP all fitted boosting | right 74.07 | anywhere 49.02 mixed 49.01 | observed gap 37.96 1.0
+EXP all fitted logistic regression | right 70.5 | anywhere 49.02 mixed 49.01 | observed gap 33.2 1.0
+EXP all fitted neural network | right 72.75 | anywhere 49.02 mixed 49.01 | observed gap 34.04 1.1
+EXP all fitted support vectors | right 69.61 | anywhere 48.29 mixed 48.23 | observed gap 31.54 1.3
+EXP all fitted nearest alloys | right 69.86 | anywhere 48.79 mixed 48.77 | observed gap 27.95 1.5
+EXP all fitted Omega and size | right 51.26 | anywhere 25.27 mixed 21.26 | observed gap 12.12 1.7
+EXP all fitted enthalpy and size | right 47.13 | anywhere 20.33 mixed 17.2 | observed gap 10.98 1.8
+EXP all fitted entropy over size | right 47.6 | anywhere 19.54 mixed 17.66 | observed gap 17.15 2.0
+EXP all fitted packing | right 52.78 | anywhere 25.86 mixed 22.87 | observed gap 12.05 2.2
+EXP all fitted first window | right 44.77 | anywhere 19.18 mixed 15.04 | observed gap 6.07 2.4
+EXP all fitted electrons alone | right 49.39 | anywhere 23.85 mixed 19.38 | observed gap 12.81 2.5
+EXP all fitted refitted rule | right 55.0 | anywhere 27.57 mixed 25.35 | observed gap 2.96 2.7
+REACH all observed 77.47
+EXP all observed the model | right 70.8 | anywhere 34.96 mixed 33.67 | observed gap 35.72 2.7
+EXP all observed boosting | right 74.07 | anywhere 40.48 mixed 39.84 | observed gap 37.96 2.7
+EXP all observed logistic regression | right 70.5 | anywhere 34.63 mixed 33.15 | observed gap 33.2 2.7
+EXP all observed neural network | right 72.75 | anywhere 38.1 mixed 37.19 | observed gap 34.04 2.7
+EXP all observed support vectors | right 69.61 | anywhere 33.26 mixed 31.72 | observed gap 31.54 2.7
+EXP all observed nearest alloys | right 69.86 | anywhere 33.57 mixed 32.11 | observed gap 27.95 2.7
+EXP all observed Omega and size | right 51.26 | anywhere 17.59 mixed 21.8 | observed gap 12.12 2.7
+EXP all observed enthalpy and size | right 47.13 | anywhere 13.94 mixed 21.8 | observed gap 10.98 2.7
+EXP all observed entropy over size | right 47.6 | anywhere 13.44 mixed 21.8 | observed gap 17.15 2.7
+EXP all observed packing | right 52.78 | anywhere 17.96 mixed 21.8 | observed gap 12.05 2.7
+EXP all observed first window | right 44.77 | anywhere 13.17 mixed 21.8 | observed gap 6.07 2.7
+EXP all observed electrons alone | right 49.39 | anywhere 16.57 mixed 21.8 | observed gap 12.81 2.7
+EXP all observed refitted rule | right 55.0 | anywhere 19.01 mixed 21.8 | observed gap 2.96 2.7
+closed form done 2.7
+WORLD second fitted corrected alpha [0.421 0.334 0.267 0.592] tau 1.0 reach 69.57 agree 58.37 fraction judged 0.128 2.8
+SIM second fitted corrected the model | anywhere 49.9 [35.5, 62.1] | obs 42.6 inside
+SIM second fitted corrected the model | mixed 49.8 [36.3, 62.1] | obs 42.6 inside
+WORLD all fitted corrected alpha [0.41  0.295 0.229 0.509] tau 1.0 reach 69.98 agree 59.27 fraction judged 0.139 3.0
+SIM all fitted corrected the model | anywhere 49.3 [40.8, 57.8] | obs 35.7 BELOW
+SIM all fitted corrected the model | mixed 49.3 [40.7, 57.2] | obs 35.7 BELOW
+WORLD second observed corrected alpha [0.421 0.334 0.267 0.592] tau 1.0 reach 77.75 agree 72.36 fraction judged 0.128 3.0
+SIM second observed corrected the model | anywhere 41.0 [25.7, 55.8] | obs 42.6 inside
+SIM second observed corrected the model | mixed 39.8 [25.3, 53.1] | obs 42.6 inside
+WORLD all observed corrected alpha [0.41  0.295 0.229 0.509] tau 1.0 reach 77.47 agree 71.72 fraction judged 0.139 3.1
+SIM all observed corrected the model | anywhere 35.1 [25.5, 45.0] | obs 35.7 inside
+SIM all observed corrected the model | mixed 34.2 [24.6, 43.5] | obs 35.7 inside
+done 3.1

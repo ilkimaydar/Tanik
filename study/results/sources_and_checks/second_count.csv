@@ -1,0 +1,59 @@
+what,second,stored,verdict
+"source, test half, the model",42.5775858903694,42.57758589,PASS
+"source, test half, logistic regression",38.66179254318481,38.661792543,PASS
+"source, test half, support vectors",29.798147468248338,29.798147468,PASS
+"source, test half, forest",42.5775858903694,42.57758589,PASS
+"source, test half, boosting",45.97039391057572,45.970393911,PASS
+"source, test half, neural network",38.726135015201976,38.726135015,PASS
+"source, test half, nearest alloys",36.34815513276251,36.348155133,PASS
+"source, test half, refitted rule",-3.4193795938353,-3.419379594,PASS
+"source, test half, Omega and size",15.208892537088593,15.208892537,PASS
+"source, test half, enthalpy and size",13.624704059543037,13.62470406,PASS
+"source, test half, entropy over size",12.69504804506167,12.695048045,PASS
+"source, test half, packing",11.510302271716842,11.510302272,PASS
+"source, test half, first window",0.4377600527845521,0.437760053,PASS
+"source, test half, electrons alone",10.562052649714785,10.56205265,PASS
+"source, test half, the model, told that the alloy is cast",41.0098468362564,41.009846836,PASS
+"source, all alloys, the model",35.716398294122015,35.716398294,PASS
+"source, all alloys, logistic regression",33.1957647955477,33.195764796,PASS
+"source, all alloys, support vectors",31.539924602014835,31.539924602,PASS
+"source, all alloys, forest",35.716398294122015,35.716398294,PASS
+"source, all alloys, boosting",37.95663073766545,37.956630738,PASS
+"source, all alloys, neural network",34.03732038722912,34.037320387,PASS
+"source, all alloys, nearest alloys",27.945435475696275,27.945435476,PASS
+"source, all alloys, refitted rule",2.9581113843987383,2.958111384,PASS
+"source, all alloys, Omega and size",12.120095425694812,12.120095426,PASS
+"source, all alloys, enthalpy and size",10.979412015163385,10.979412015,PASS
+"source, all alloys, entropy over size",17.15033228073309,17.150332281,PASS
+"source, all alloys, packing",12.048877947156898,12.048877947,PASS
+"source, all alloys, first window",6.070284683379768,6.070284683,PASS
+"source, all alloys, electrons alone",12.808854433064734,12.808854433,PASS
+"source, all alloys, the model, told that the alloy is cast",37.168836551958684,37.168836552,PASS
+"test half, without F",36.50294216974852,36.50294217,PASS
+"test half, without B",38.301076591257235,38.301076591,PASS
+"test half, without D",42.1360530884422,42.136053088,PASS
+"test half, without O",61.35612119184615,61.356121192,PASS
+"all alloys, without F",38.176603764520635,38.176603765,PASS
+"all alloys, without B",35.74914217523824,35.749142175,PASS
+"all alloys, without D",36.25682175313406,36.256821753,PASS
+"all alloys, without O",31.168282599291018,31.168282599,PASS
+"test half, class F",72.15219831463291,72.152198315,PASS
+"test half, class B",58.37855042136986,58.378550421,PASS
+"test half, class D",47.288740886601225,47.288740887,PASS
+"test half, class O",25.985622026635415,25.985622027,PASS
+"all alloys, class F",25.96946297389099,25.969462974,PASS
+"all alloys, class B",35.55583169147024,35.555831691,PASS
+"all alloys, class D",33.00242294134931,33.002422941,PASS
+"all alloys, class O",40.9910559756919,40.991055976,PASS
+"test half, not the largest share",42.5775858903694,42.57758589,PASS
+"test half, share below 0.1",38.08249452893429,38.082494529,PASS
+"test half, share below 0.2",49.00330904340759,49.003309043,PASS
+"test half, share below 0.3",58.46673087794623,58.466730878,PASS
+"test half, share below 0.4",58.43606158283177,58.436061583,PASS
+"test half, share below 0.5",45.84877064341115,45.848770643,PASS
+"all alloys, not the largest share",35.716398294122015,35.716398294,PASS
+"all alloys, share below 0.1",47.71747415363861,47.717474154,PASS
+"all alloys, share below 0.2",29.863410545813693,29.863410546,PASS
+"all alloys, share below 0.3",40.59711552770272,40.597115528,PASS
+"all alloys, share below 0.4",42.44920159406832,42.449201594,PASS
+"all alloys, share below 0.5",38.34873902979217,38.34873903,PASS

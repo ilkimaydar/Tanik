@@ -5,6 +5,11 @@
 | `PLAN.md` | the four tests with their bars and all three outcomes in words, the data, the predictors, the statistics, the order of the openings |
 | `CHANGES.md` | every change after the plan was fixed, with time and reason: repairs of the readers before any result (1 to 12), and descriptions that were added later (13 and 14) |
 | `CHECKSUMS.txt` | SHA-256 of the plan and of every program, for each of the seals |
+| `PLAN_SOURCES_AND_CHECKS.md` | added 1 January 2027, after both openings: every source, classes, thresholds, checks of the inference, the two forms of collection B |
+| `PLAN_ACCURACY_ALONE.md` | added 1 January 2027: how much of the gap follows from the accuracy of a source alone; simulation and criteria |
+| `PLAN_SECOND_COUNTS.md` | added 1 January 2027: the two further counts of that simulation and what came of the first of them |
+
+The three plans of 1 January are cleaned copies, as their first lines say; they are not among the sealed files and `CHECKSUMS.txt` does not list them.
 
 In these copies a few words are replaced: names of the working steps, and remarks that belong to a manuscript. The checksums belong to the files before that. `../PROVENANCE.txt` lists every changed file with both checksums. The working steps and the reviews that a plan names were sessions of an AI system inside the project, not those of a journal or a conference.
 

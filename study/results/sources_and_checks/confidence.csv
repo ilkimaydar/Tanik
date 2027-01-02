@@ -1,0 +1,5 @@
+where,alloys_kept,median,reports_contradicted,alloys,share_contradicted,rate_contradicted,rate_supported,gap,low,high
+test half,largest share at least the median,0.66377,4,54,5.401234569,42.398838338,84.076755037,45.615013357,25.203834134,66.02619258
+test half,largest share below the median,0.66377,25,53,38.78768163,32.489495197,63.140933032,32.638661463,7.728388511,57.548934416
+all alloys,largest share at least the median,0.662795,19,124,8.891600819,33.865493204,87.194806326,50.97588193,23.587403998,78.364359863
+all alloys,largest share below the median,0.662795,72,124,49.034617589,40.503482901,63.309672973,20.666003177,5.398719014,35.933287339
